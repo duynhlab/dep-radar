@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T10:38:06.111Z",
+  "generatedAt": "2026-11-28T21:48:04.660Z",
   "prs": [
     {
       "areas": [
@@ -330,7 +330,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update clickhouse/clickhouse-server docker tag to v26.11",
-      "updatedAt": "2026-11-28T02:45:24Z",
+      "updatedAt": "2026-11-28T17:54:40Z",
       "url": "https://github.com/duynhlab/homelab/pull/1597",
       "verdict": null
     },
@@ -436,7 +436,7 @@
         "from": "60bb5a5",
         "name": "clickhouse/clickhouse-server",
         "sourceUrl": null,
-        "to": "953255f",
+        "to": "7f50095",
         "updateType": "digest"
       },
       "holdReason": null,
@@ -450,8 +450,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update clickhouse/clickhouse-server:26.10 docker digest to 953255f",
-      "updatedAt": "2026-11-27T15:08:46Z",
+      "title": "chore(deps): update clickhouse/clickhouse-server:26.10 docker digest to 7f50095",
+      "updatedAt": "2026-11-28T17:54:33Z",
       "url": "https://github.com/duynhlab/homelab/pull/1590",
       "verdict": null
     },
