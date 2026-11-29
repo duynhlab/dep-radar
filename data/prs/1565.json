@@ -18,7 +18,7 @@
   "files": [
     "kubernetes/infra/controllers/kyverno/helmrelease.yaml"
   ],
-  "headSha": "24ac056c18c87f30ac717fe73a331eeb1b9b0ce9",
+  "headSha": "e04f8edd80c0aa92fe10c6e54b45a5adfc764ba7",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-27T11:00:42.861Z",
+  "syncedAt": "2026-11-29T10:39:37.184Z",
   "title": "chore(deps): update helm release kyverno to v3.10.0",
-  "updatedAt": "2026-11-27T06:49:16Z",
+  "updatedAt": "2026-11-29T01:54:47Z",
   "url": "https://github.com/duynhlab/homelab/pull/1565"
 }

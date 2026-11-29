@@ -18,7 +18,7 @@
   "files": [
     "local-stack/compose.analytics.yaml"
   ],
-  "headSha": "b3e4f0f16cd9f0f8974ace74fc66dbd447ec2b9b",
+  "headSha": "b85fb531f361c7eca196e7ab2068138f603c7d46",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-28T21:48:04.660Z",
+  "syncedAt": "2026-11-29T10:39:37.184Z",
   "title": "chore(deps): update clickhouse/clickhouse-server:26.10 docker digest to 7f50095",
-  "updatedAt": "2026-11-28T17:54:33Z",
+  "updatedAt": "2026-11-29T01:53:40Z",
   "url": "https://github.com/duynhlab/homelab/pull/1590"
 }

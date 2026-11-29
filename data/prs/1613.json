@@ -18,7 +18,7 @@
   "files": [
     "local-stack/compose.analytics.yaml"
   ],
-  "headSha": "4fe4ee33dfbdb2975c6a2447b7abe173326df8c6",
+  "headSha": "2bf34bd3e8fb3fc9b2ed5acb696e227d9ac17360",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-27T11:00:42.861Z",
+  "syncedAt": "2026-11-29T10:39:37.184Z",
   "title": "chore(deps): update rustfs/rustfs docker tag to v1.0.7",
-  "updatedAt": "2026-11-27T06:48:43Z",
+  "updatedAt": "2026-11-29T01:54:07Z",
   "url": "https://github.com/duynhlab/homelab/pull/1613"
 }

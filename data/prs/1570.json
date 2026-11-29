@@ -18,7 +18,7 @@
   "files": [
     "kubernetes/infra/controllers/caching/valkey/helmrelease.yaml"
   ],
-  "headSha": "a9b33a9ae2fc76bacc156fb02b44da18e5b60dc4",
+  "headSha": "dbdf9c98a0f02d3a65c7b430d8a8f671639f1f99",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-27T11:00:42.861Z",
+  "syncedAt": "2026-11-29T10:39:37.184Z",
   "title": "chore(deps): update helm release valkey to v1",
-  "updatedAt": "2026-11-27T06:50:11Z",
+  "updatedAt": "2026-11-29T01:55:59Z",
   "url": "https://github.com/duynhlab/homelab/pull/1570"
 }

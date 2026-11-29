@@ -18,7 +18,7 @@
   "files": [
     "kubernetes/infra/controllers/tracing/otel-collector/otel-collector.yaml"
   ],
-  "headSha": "b8684d9065e134069331c5002d664cbb5ea5c6c0",
+  "headSha": "4d7b7456715483720209cb6a34ddaf793fc17a3a",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-27T11:00:42.861Z",
+  "syncedAt": "2026-11-29T10:39:37.184Z",
   "title": "chore(deps): update helm release opentelemetry-collector to <0.184.0",
-  "updatedAt": "2026-11-27T06:49:22Z",
+  "updatedAt": "2026-11-29T01:54:52Z",
   "url": "https://github.com/duynhlab/homelab/pull/1599"
 }

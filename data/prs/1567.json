@@ -19,7 +19,7 @@
     "local-stack/analytics/postgres/Dockerfile",
     "local-stack/compose.yaml"
   ],
-  "headSha": "d231308a57555cc0f72481d062251f7166529d5a",
+  "headSha": "d057d74c42f93d6df0cf9d0c90a57e074cea064c",
   "isDraft": false,
   "labels": [
     "size/S"
@@ -35,8 +35,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-27T11:00:42.861Z",
+  "syncedAt": "2026-11-29T10:39:37.184Z",
   "title": "chore(deps): update postgres docker tag to v18.7",
-  "updatedAt": "2026-11-27T06:49:34Z",
+  "updatedAt": "2026-11-29T01:55:08Z",
   "url": "https://github.com/duynhlab/homelab/pull/1567"
 }
