@@ -5,7 +5,7 @@
   "author": "renovate",
   "branch": "renovate/victoriametrics-victoria-logs-1.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-11-22T14:10:00Z",
   "createdAt": "2026-11-17T07:09:48Z",
   "dependency": {
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-11-22T20:46:27.558Z",
+  "syncedAt": "2026-11-30T11:54:00.230Z",
   "title": "chore(deps): update victoriametrics/victoria-logs docker tag to v1.54.0",
   "updatedAt": "2026-11-22T14:10:02Z",
   "url": "https://github.com/duynhlab/homelab/pull/1569"

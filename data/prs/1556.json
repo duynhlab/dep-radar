@@ -6,7 +6,7 @@
   "author": "renovate",
   "branch": "renovate/grafana-monorepo",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-11-22T14:09:22Z",
   "createdAt": "2026-11-17T07:08:25Z",
   "dependency": {
@@ -36,7 +36,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-11-22T20:46:27.558Z",
+  "syncedAt": "2026-11-30T11:54:00.230Z",
   "title": "chore(deps): update grafana/grafana docker tag to v13.3.1",
   "updatedAt": "2026-11-22T14:09:25Z",
   "url": "https://github.com/duynhlab/homelab/pull/1556"

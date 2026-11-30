@@ -5,7 +5,7 @@
   "author": "renovate",
   "branch": "renovate/opentelemetry-collector-0.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-11-22T14:08:45Z",
   "createdAt": "2026-11-18T06:16:59Z",
   "dependency": {
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-11-22T20:46:27.558Z",
+  "syncedAt": "2026-11-30T11:54:00.230Z",
   "title": "chore(deps): update helm release opentelemetry-collector to <0.183.0",
   "updatedAt": "2026-11-22T14:08:47Z",
   "url": "https://github.com/duynhlab/homelab/pull/1574"
