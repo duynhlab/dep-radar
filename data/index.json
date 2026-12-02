@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:47:06.838Z",
+  "generatedAt": "2026-12-02T12:32:35.208Z",
   "prs": [
     {
       "areas": [
@@ -391,7 +391,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update clickhouse/clickhouse-server docker tag to v26.11",
-      "updatedAt": "2026-11-30T19:55:40Z",
+      "updatedAt": "2026-12-01T20:47:10Z",
       "url": "https://github.com/duynhlab/homelab/pull/1597",
       "verdict": null
     },
@@ -641,14 +641,14 @@
       "areas": [
         "platform"
       ],
-      "bucket": "waiting",
-      "ci": "SUCCESS",
+      "bucket": "blocked",
+      "ci": "FAILURE",
       "createdAt": "2026-11-17T07:09:53Z",
       "dependency": {
         "from": "0.12.1",
         "name": "valkey",
         "sourceUrl": "https://valkey.io/valkey-helm/",
-        "to": "1.0.0",
+        "to": "1.1.0",
         "updateType": "major"
       },
       "holdReason": null,
@@ -663,7 +663,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update helm release valkey to v1",
-      "updatedAt": "2026-11-29T01:55:59Z",
+      "updatedAt": "2026-12-01T20:47:16Z",
       "url": "https://github.com/duynhlab/homelab/pull/1570",
       "verdict": null
     },
@@ -2411,66 +2411,6 @@
       "title": "chore(deps): update renovatebot/github-action action to v46.3.13",
       "updatedAt": "2026-11-12T03:07:06Z",
       "url": "https://github.com/duynhlab/homelab/pull/1521",
-      "verdict": null
-    },
-    {
-      "areas": [
-        "platform"
-      ],
-      "bucket": "closed",
-      "ci": null,
-      "createdAt": "2026-10-31T12:29:35Z",
-      "dependency": {
-        "from": "v4.7.0",
-        "name": "registry.k8s.io/git-sync/git-sync",
-        "sourceUrl": "https://github.com/kubernetes/git-sync",
-        "to": "v4.8.0",
-        "updateType": "minor"
-      },
-      "holdReason": null,
-      "impact": null,
-      "labels": [
-        "size/XS"
-      ],
-      "mergeable": "UNKNOWN",
-      "number": 1471,
-      "reviewedAt": null,
-      "reviewState": "missing",
-      "state": "closed",
-      "summary": null,
-      "title": "chore(deps): update registry.k8s.io/git-sync/git-sync docker tag to v4.8.0 - autoclosed",
-      "updatedAt": "2026-11-01T05:34:08Z",
-      "url": "https://github.com/duynhlab/homelab/pull/1471",
-      "verdict": null
-    },
-    {
-      "areas": [
-        "ci"
-      ],
-      "bucket": "merged",
-      "ci": null,
-      "createdAt": "2026-10-31T12:29:28Z",
-      "dependency": {
-        "from": "v46.3.10",
-        "name": "renovatebot/github-action",
-        "sourceUrl": "https://github.com/renovatebot/github-action",
-        "to": "v46.3.11",
-        "updateType": "patch"
-      },
-      "holdReason": null,
-      "impact": null,
-      "labels": [
-        "size/XS"
-      ],
-      "mergeable": "UNKNOWN",
-      "number": 1470,
-      "reviewedAt": null,
-      "reviewState": "missing",
-      "state": "merged",
-      "summary": null,
-      "title": "chore(deps): update renovatebot/github-action action to v46.3.11",
-      "updatedAt": "2026-11-01T04:48:41Z",
-      "url": "https://github.com/duynhlab/homelab/pull/1470",
       "verdict": null
     },
     {
