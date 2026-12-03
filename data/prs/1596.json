@@ -18,7 +18,7 @@
   "files": [
     "kubernetes/infra/configs/clickhouse-keeper/clickhousekeeperinstallation.yaml"
   ],
-  "headSha": "a1278ce5e47dccb369296a534179fed44560762e",
+  "headSha": "bea8d10df36e7a05c46535a68ba2248b9b4cc650",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-29T10:39:37.184Z",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
   "title": "chore(deps): update clickhouse/clickhouse-keeper docker tag to v26.11",
-  "updatedAt": "2026-11-29T01:54:11Z",
+  "updatedAt": "2026-12-03T04:28:02Z",
   "url": "https://github.com/duynhlab/homelab/pull/1596"
 }

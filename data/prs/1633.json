@@ -1,0 +1,41 @@
+{
+  "areas": [
+    "local-stack"
+  ],
+  "author": "renovate",
+  "branch": "renovate/timberio-vector-0.x",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
+  "closedAt": null,
+  "createdAt": "2026-12-03T04:11:02Z",
+  "dependency": {
+    "from": "0.62.0-alpine",
+    "name": "timberio/vector",
+    "sourceUrl": "https://github.com/vectordotdev/vector",
+    "to": "0.63.0-alpine",
+    "updateType": "minor"
+  },
+  "files": [
+    "local-stack/compose.yaml"
+  ],
+  "headSha": "3d1812cfe66b7fa5f51e02ef3f0cbe422b89f76b",
+  "isDraft": false,
+  "labels": [
+    "size/XS"
+  ],
+  "mergeable": "MERGEABLE",
+  "mergedAt": null,
+  "notesTruncated": false,
+  "number": 1633,
+  "releaseNotesMarkdown": "### vectordotdev/vector (timberio/vector)\n\n### [`v0.63.0`](https://redirect.github.com/vectordotdev/vector/releases/tag/v0.63.0)\n\n[Compare Source](https://redirect.github.com/vectordotdev/vector/compare/v0.62.0...v0.63.0)\n\nThe [COSE team](https://opensource.datadoghq.com/about/#the-community-open-source-engineering-team) is happy to announce Vector `0.63.0`! 🚀\n\n[Vector](https://vector.dev) is a lightweight, ultra-fast tool for building observability pipelines that puts you in control of your data.\n\nThanks to the 21 contributors who made the 32 changes in this release:\n\n- [1 breaking change](https://vector.dev/releases/0.63.0/#breaking-changes)\n- [1 security change](https://vector.dev/releases/0.63.0/#security-changes)\n- [4 new features](https://vector.dev/releases/0.63.0/#new-features)\n- [12 enhancements](https://vector.dev/releases/0.63.0/#enhancements)\n- [14 bug fixes](https://vector.dev/releases/0.63.0/#bug-fixes)\n\nUpgrading to 0.63? Read the [upgrade guide](https://vector.dev/releases/0.63.0/#upgrade-guide).\n\n[View the full release notes](https://vector.dev/releases/0.63.0/) · See upcoming releases on the [release calendar](https://calendar.vector.dev).",
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "open",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
+  "title": "chore(deps): update timberio/vector docker tag to v0.63.0",
+  "updatedAt": "2026-12-03T04:29:47Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1633"
+}

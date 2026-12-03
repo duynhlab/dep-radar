@@ -18,7 +18,7 @@
   "files": [
     "kubernetes/infra/controllers/storage/rustfs/helmrelease.yaml"
   ],
-  "headSha": "8ff3ab3b0a184d705d29406d21fb6eed8200ff58",
+  "headSha": "4e2758ff24515e6f44dda869cf11e3353bbd2a62",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-29T10:39:37.184Z",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
   "title": "chore(deps): update helm release rustfs to v1.0.7",
-  "updatedAt": "2026-11-29T01:54:02Z",
+  "updatedAt": "2026-12-03T04:27:48Z",
   "url": "https://github.com/duynhlab/homelab/pull/1611"
 }

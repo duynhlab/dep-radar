@@ -18,7 +18,7 @@
   "files": [
     "terraform/.terraform.lock.hcl"
   ],
-  "headSha": "d118b6eb603f64abe749a849e3bd4538080163fe",
+  "headSha": "c1dca0b9db8d93b485ff2ba9f5c5532cd7b92b8c",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-29T10:39:37.184Z",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
   "title": "chore(deps): update terraform kubernetes to v3.6.0",
-  "updatedAt": "2026-11-29T01:55:23Z",
+  "updatedAt": "2026-12-03T04:29:42Z",
   "url": "https://github.com/duynhlab/homelab/pull/1619"
 }

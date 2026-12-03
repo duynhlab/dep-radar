@@ -19,7 +19,7 @@
     "kubernetes/infra/configs/observability/grafana/datasource-victoriametrics.yaml",
     "kubernetes/infra/configs/observability/grafana/grafana.yaml"
   ],
-  "headSha": "ace8cc1e44b42990d46429153b0eea6016125828",
+  "headSha": "a8594ae238ca88cdbedc0b2902fb07ba4f560ae4",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -35,8 +35,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-29T10:39:37.184Z",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
   "title": "chore(deps): update dependency victoriametrics/victoriametrics-datasource to v1.0.3",
-  "updatedAt": "2026-11-29T01:53:44Z",
+  "updatedAt": "2026-12-03T04:27:32Z",
   "url": "https://github.com/duynhlab/homelab/pull/1592"
 }

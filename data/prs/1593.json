@@ -20,7 +20,7 @@
     "kubernetes/infra/configs/observability/grafana/grafana.yaml",
     "local-stack/compose.yaml"
   ],
-  "headSha": "a3405c33b82f2acc8c593b1160e0b43bf0883887",
+  "headSha": "19755c23c57e196ca5570977de75389551e0a8f4",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -36,8 +36,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-29T10:39:37.184Z",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
   "title": "chore(deps): update grafana/grafana docker tag to v13.3.2",
-  "updatedAt": "2026-11-29T01:53:57Z",
+  "updatedAt": "2026-12-03T04:27:43Z",
   "url": "https://github.com/duynhlab/homelab/pull/1593"
 }

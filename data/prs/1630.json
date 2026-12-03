@@ -1,0 +1,41 @@
+{
+  "areas": [
+    "platform"
+  ],
+  "author": "renovate",
+  "branch": "renovate/pyroscope-2.x",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
+  "closedAt": null,
+  "createdAt": "2026-12-03T04:10:30Z",
+  "dependency": {
+    "from": "2.4.4",
+    "name": "pyroscope",
+    "sourceUrl": "https://grafana.com/oss/pyroscope/",
+    "to": "2.5.0",
+    "updateType": "minor"
+  },
+  "files": [
+    "kubernetes/infra/controllers/profiling/pyroscope/helmrelease.yaml"
+  ],
+  "headSha": "0666014ddf6218741937957104711e376cfe57cb",
+  "isDraft": false,
+  "labels": [
+    "size/XS"
+  ],
+  "mergeable": "MERGEABLE",
+  "mergedAt": null,
+  "notesTruncated": false,
+  "number": 1630,
+  "releaseNotesMarkdown": "### grafana/helm-charts (pyroscope)\n\n### [`v2.5.0`](https://redirect.github.com/grafana/helm-charts/releases/tag/pyroscope-2.5.0)\n\n[Compare Source](https://redirect.github.com/grafana/helm-charts/compare/pyroscope-2.4.4...pyroscope-2.5.0)\n\nA horizontally scalable, highly available, multi-tenant continuous profiling database.\n\nSource commit: [grafana/pyroscope@`1ce8b01`](https://redirect.github.com/grafana/pyroscope/commit/1ce8b018085fa1d5d4294ff518618abc3f7cf4c3)\n\nTag on source: <https://github.com/grafana/pyroscope/releases/tag/pyroscope-2.5.0>",
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "open",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
+  "title": "chore(deps): update helm release pyroscope to v2.5.0",
+  "updatedAt": "2026-12-03T04:29:04Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1630"
+}

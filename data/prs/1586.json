@@ -18,7 +18,7 @@
   "files": [
     "local-stack/compose.yaml"
   ],
-  "headSha": "21bc6e5be2e50aafb5d039bbb9823cb7936ce48f",
+  "headSha": "62755de1bc5615f27f13380079462358dc569a8f",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-29T10:39:37.184Z",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
   "title": "chore(deps): update valkey/valkey docker tag to v9.2.1",
-  "updatedAt": "2026-11-29T01:55:28Z",
+  "updatedAt": "2026-12-03T04:29:52Z",
   "url": "https://github.com/duynhlab/homelab/pull/1586"
 }

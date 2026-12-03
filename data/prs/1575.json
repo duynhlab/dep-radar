@@ -18,7 +18,7 @@
   "files": [
     "kubernetes/infra/controllers/metrics/sloth-operator.yaml"
   ],
-  "headSha": "d2ebc4bdafd20aef0e5594507dc1246e297bb6ce",
+  "headSha": "46205789ea5864df3002b45a855ee33e93b42f81",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-29T10:39:37.184Z",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
   "title": "chore(deps): update registry.k8s.io/git-sync/git-sync docker tag to v4.8.1",
-  "updatedAt": "2026-11-29T01:55:18Z",
+  "updatedAt": "2026-12-03T04:29:36Z",
   "url": "https://github.com/duynhlab/homelab/pull/1575"
 }

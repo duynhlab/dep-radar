@@ -1,6 +1,216 @@
 {
-  "generatedAt": "2026-12-02T12:32:35.208Z",
+  "generatedAt": "2026-12-03T16:41:30.739Z",
   "prs": [
+    {
+      "areas": [
+        "local-stack"
+      ],
+      "bucket": "waiting",
+      "ci": "SUCCESS",
+      "createdAt": "2026-12-03T04:11:02Z",
+      "dependency": {
+        "from": "0.62.0-alpine",
+        "name": "timberio/vector",
+        "sourceUrl": "https://github.com/vectordotdev/vector",
+        "to": "0.63.0-alpine",
+        "updateType": "minor"
+      },
+      "holdReason": null,
+      "impact": null,
+      "labels": [
+        "size/XS"
+      ],
+      "mergeable": "MERGEABLE",
+      "number": 1633,
+      "reviewedAt": null,
+      "reviewState": "missing",
+      "state": "open",
+      "summary": null,
+      "title": "chore(deps): update timberio/vector docker tag to v0.63.0",
+      "updatedAt": "2026-12-03T04:29:47Z",
+      "url": "https://github.com/duynhlab/homelab/pull/1633",
+      "verdict": null
+    },
+    {
+      "areas": [
+        "platform"
+      ],
+      "bucket": "waiting",
+      "ci": "SUCCESS",
+      "createdAt": "2026-12-03T04:10:53Z",
+      "dependency": {
+        "from": "2.42.5",
+        "name": "public.ecr.aws/aws-cli/aws-cli",
+        "sourceUrl": null,
+        "to": "2.43.2",
+        "updateType": "minor"
+      },
+      "holdReason": null,
+      "impact": null,
+      "labels": [
+        "size/XS"
+      ],
+      "mergeable": "MERGEABLE",
+      "number": 1632,
+      "reviewedAt": null,
+      "reviewState": "missing",
+      "state": "open",
+      "summary": null,
+      "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.43.2",
+      "updatedAt": "2026-12-03T04:29:31Z",
+      "url": "https://github.com/duynhlab/homelab/pull/1632",
+      "verdict": null
+    },
+    {
+      "areas": [
+        "platform"
+      ],
+      "bucket": "waiting",
+      "ci": "SUCCESS",
+      "createdAt": "2026-12-03T04:10:37Z",
+      "dependency": {
+        "from": "0.62.1",
+        "name": "vector",
+        "sourceUrl": "https://vector.dev/",
+        "to": "0.63.0",
+        "updateType": "minor"
+      },
+      "holdReason": null,
+      "impact": null,
+      "labels": [
+        "size/XS"
+      ],
+      "mergeable": "MERGEABLE",
+      "number": 1631,
+      "reviewedAt": null,
+      "reviewState": "missing",
+      "state": "open",
+      "summary": null,
+      "title": "chore(deps): update helm release vector to v0.63.0",
+      "updatedAt": "2026-12-03T04:29:10Z",
+      "url": "https://github.com/duynhlab/homelab/pull/1631",
+      "verdict": null
+    },
+    {
+      "areas": [
+        "platform"
+      ],
+      "bucket": "waiting",
+      "ci": "SUCCESS",
+      "createdAt": "2026-12-03T04:10:30Z",
+      "dependency": {
+        "from": "2.4.4",
+        "name": "pyroscope",
+        "sourceUrl": "https://grafana.com/oss/pyroscope/",
+        "to": "2.5.0",
+        "updateType": "minor"
+      },
+      "holdReason": null,
+      "impact": null,
+      "labels": [
+        "size/XS"
+      ],
+      "mergeable": "MERGEABLE",
+      "number": 1630,
+      "reviewedAt": null,
+      "reviewState": "missing",
+      "state": "open",
+      "summary": null,
+      "title": "chore(deps): update helm release pyroscope to v2.5.0",
+      "updatedAt": "2026-12-03T04:29:04Z",
+      "url": "https://github.com/duynhlab/homelab/pull/1630",
+      "verdict": null
+    },
+    {
+      "areas": [
+        "local-stack"
+      ],
+      "bucket": "waiting",
+      "ci": "SUCCESS",
+      "createdAt": "2026-12-03T04:10:22Z",
+      "dependency": {
+        "from": "2.4.4",
+        "name": "grafana/pyroscope",
+        "sourceUrl": null,
+        "to": "2.5.0",
+        "updateType": "minor"
+      },
+      "holdReason": null,
+      "impact": null,
+      "labels": [
+        "size/XS"
+      ],
+      "mergeable": "MERGEABLE",
+      "number": 1629,
+      "reviewedAt": null,
+      "reviewState": "missing",
+      "state": "open",
+      "summary": null,
+      "title": "chore(deps): update grafana/pyroscope docker tag to v2.5.0",
+      "updatedAt": "2026-12-03T04:28:49Z",
+      "url": "https://github.com/duynhlab/homelab/pull/1629",
+      "verdict": null
+    },
+    {
+      "areas": [
+        "platform"
+      ],
+      "bucket": "waiting",
+      "ci": "SUCCESS",
+      "createdAt": "2026-12-03T04:10:13Z",
+      "dependency": {
+        "from": "2.5.0",
+        "name": "floci/floci",
+        "sourceUrl": "https://floci.io",
+        "to": "2.6.0",
+        "updateType": "minor"
+      },
+      "holdReason": null,
+      "impact": null,
+      "labels": [
+        "size/XS"
+      ],
+      "mergeable": "MERGEABLE",
+      "number": 1628,
+      "reviewedAt": null,
+      "reviewState": "missing",
+      "state": "open",
+      "summary": null,
+      "title": "chore(deps): update floci/floci docker tag to v2.6.0",
+      "updatedAt": "2026-12-03T04:28:36Z",
+      "url": "https://github.com/duynhlab/homelab/pull/1628",
+      "verdict": null
+    },
+    {
+      "areas": [
+        "local-stack"
+      ],
+      "bucket": "waiting",
+      "ci": "SUCCESS",
+      "createdAt": "2026-12-03T04:09:51Z",
+      "dependency": {
+        "from": "2.42.5",
+        "name": "amazon/aws-cli",
+        "sourceUrl": null,
+        "to": "2.43.2",
+        "updateType": "minor"
+      },
+      "holdReason": null,
+      "impact": null,
+      "labels": [
+        "size/XS"
+      ],
+      "mergeable": "MERGEABLE",
+      "number": 1627,
+      "reviewedAt": null,
+      "reviewState": "missing",
+      "state": "open",
+      "summary": null,
+      "title": "chore(deps): update amazon/aws-cli docker tag to v2.43.2",
+      "updatedAt": "2026-12-03T04:27:57Z",
+      "url": "https://github.com/duynhlab/homelab/pull/1627",
+      "verdict": null
+    },
     {
       "areas": [
         "ci"
@@ -27,7 +237,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update renovatebot/github-action action to v48",
-      "updatedAt": "2026-11-30T02:57:35Z",
+      "updatedAt": "2026-12-03T04:30:40Z",
       "url": "https://github.com/duynhlab/homelab/pull/1621",
       "verdict": null
     },
@@ -57,7 +267,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update victoriametrics/victoria-logs docker tag to v1.55.0",
-      "updatedAt": "2026-11-29T01:55:34Z",
+      "updatedAt": "2026-12-03T04:29:57Z",
       "url": "https://github.com/duynhlab/homelab/pull/1620",
       "verdict": null
     },
@@ -87,7 +297,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update terraform kubernetes to v3.6.0",
-      "updatedAt": "2026-11-29T01:55:23Z",
+      "updatedAt": "2026-12-03T04:29:42Z",
       "url": "https://github.com/duynhlab/homelab/pull/1619",
       "verdict": null
     },
@@ -118,7 +328,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update dependency victoriametrics/victorialogs-datasource to v0.35.0",
-      "updatedAt": "2026-11-29T01:54:28Z",
+      "updatedAt": "2026-12-03T04:28:20Z",
       "url": "https://github.com/duynhlab/homelab/pull/1618",
       "verdict": null
     },
@@ -149,7 +359,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update otel/opentelemetry-collector-contrib docker tag to v0.166.0",
-      "updatedAt": "2026-11-29T01:54:57Z",
+      "updatedAt": "2026-12-03T04:29:17Z",
       "url": "https://github.com/duynhlab/homelab/pull/1614",
       "verdict": null
     },
@@ -179,7 +389,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update rustfs/rustfs docker tag to v1.0.7",
-      "updatedAt": "2026-11-29T01:54:07Z",
+      "updatedAt": "2026-12-03T04:27:53Z",
       "url": "https://github.com/duynhlab/homelab/pull/1613",
       "verdict": null
     },
@@ -209,7 +419,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update helm release rustfs to v1.0.7",
-      "updatedAt": "2026-11-29T01:54:02Z",
+      "updatedAt": "2026-12-03T04:27:48Z",
       "url": "https://github.com/duynhlab/homelab/pull/1611",
       "verdict": null
     },
@@ -239,7 +449,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update victoriametrics/vmalert docker tag to v1.157.0",
-      "updatedAt": "2026-11-29T01:55:48Z",
+      "updatedAt": "2026-12-03T04:30:14Z",
       "url": "https://github.com/duynhlab/homelab/pull/1602",
       "verdict": null
     },
@@ -269,7 +479,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update victoriametrics/vmagent docker tag to v1.157.0",
-      "updatedAt": "2026-11-29T01:55:43Z",
+      "updatedAt": "2026-12-03T04:30:09Z",
       "url": "https://github.com/duynhlab/homelab/pull/1601",
       "verdict": null
     },
@@ -299,7 +509,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update victoriametrics/victoria-metrics docker tag to v1.157.0",
-      "updatedAt": "2026-11-29T01:55:38Z",
+      "updatedAt": "2026-12-03T04:30:02Z",
       "url": "https://github.com/duynhlab/homelab/pull/1600",
       "verdict": null
     },
@@ -329,7 +539,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update helm release opentelemetry-collector to <0.185.0",
-      "updatedAt": "2026-12-01T01:09:33Z",
+      "updatedAt": "2026-12-03T04:28:59Z",
       "url": "https://github.com/duynhlab/homelab/pull/1599",
       "verdict": null
     },
@@ -345,7 +555,7 @@
         "from": "4.23.5",
         "name": "grafana/clickhouse-datasource",
         "sourceUrl": "https://github.com/grafana/clickhouse-datasource",
-        "to": "4.24.0",
+        "to": "4.25.0",
         "updateType": "minor"
       },
       "holdReason": null,
@@ -359,8 +569,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update dependency grafana/clickhouse-datasource to v4.24.0",
-      "updatedAt": "2026-11-29T01:54:22Z",
+      "title": "chore(deps): update dependency grafana/clickhouse-datasource to v4.25.0",
+      "updatedAt": "2026-12-03T04:28:15Z",
       "url": "https://github.com/duynhlab/homelab/pull/1598",
       "verdict": null
     },
@@ -391,7 +601,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update clickhouse/clickhouse-server docker tag to v26.11",
-      "updatedAt": "2026-12-01T20:47:10Z",
+      "updatedAt": "2026-12-03T04:28:10Z",
       "url": "https://github.com/duynhlab/homelab/pull/1597",
       "verdict": null
     },
@@ -421,7 +631,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update clickhouse/clickhouse-keeper docker tag to v26.11",
-      "updatedAt": "2026-11-29T01:54:11Z",
+      "updatedAt": "2026-12-03T04:28:02Z",
       "url": "https://github.com/duynhlab/homelab/pull/1596",
       "verdict": null
     },
@@ -452,7 +662,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update grafana/grafana docker tag to v13.3.2",
-      "updatedAt": "2026-11-29T01:53:57Z",
+      "updatedAt": "2026-12-03T04:27:43Z",
       "url": "https://github.com/duynhlab/homelab/pull/1593",
       "verdict": null
     },
@@ -482,7 +692,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update dependency victoriametrics/victoriametrics-datasource to v1.0.3",
-      "updatedAt": "2026-11-29T01:53:44Z",
+      "updatedAt": "2026-12-03T04:27:32Z",
       "url": "https://github.com/duynhlab/homelab/pull/1592",
       "verdict": null
     },
@@ -497,7 +707,7 @@
         "from": "60bb5a5",
         "name": "clickhouse/clickhouse-server",
         "sourceUrl": null,
-        "to": "27ee5c6",
+        "to": "94168ab",
         "updateType": "digest"
       },
       "holdReason": null,
@@ -511,8 +721,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update clickhouse/clickhouse-server:26.10 docker digest to 27ee5c6",
-      "updatedAt": "2026-11-30T14:47:19Z",
+      "title": "chore(deps): update clickhouse/clickhouse-server:26.10 docker digest to 94168ab",
+      "updatedAt": "2026-12-03T04:27:27Z",
       "url": "https://github.com/duynhlab/homelab/pull/1590",
       "verdict": null
     },
@@ -542,7 +752,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update postgres docker tag to v19",
-      "updatedAt": "2026-11-29T01:56:08Z",
+      "updatedAt": "2026-12-03T04:30:34Z",
       "url": "https://github.com/duynhlab/homelab/pull/1588",
       "verdict": null
     },
@@ -573,7 +783,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update ghcr.io/cloudnative-pg/postgresql docker tag to v19",
-      "updatedAt": "2026-11-29T01:55:54Z",
+      "updatedAt": "2026-12-03T04:30:21Z",
       "url": "https://github.com/duynhlab/homelab/pull/1587",
       "verdict": null
     },
@@ -603,7 +813,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update valkey/valkey docker tag to v9.2.1",
-      "updatedAt": "2026-11-29T01:55:28Z",
+      "updatedAt": "2026-12-03T04:29:52Z",
       "url": "https://github.com/duynhlab/homelab/pull/1586",
       "verdict": null
     },
@@ -633,7 +843,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update registry.k8s.io/git-sync/git-sync docker tag to v4.8.1",
-      "updatedAt": "2026-11-29T01:55:18Z",
+      "updatedAt": "2026-12-03T04:29:36Z",
       "url": "https://github.com/duynhlab/homelab/pull/1575",
       "verdict": null
     },
@@ -641,8 +851,8 @@
       "areas": [
         "platform"
       ],
-      "bucket": "blocked",
-      "ci": "FAILURE",
+      "bucket": "waiting",
+      "ci": "SUCCESS",
       "createdAt": "2026-11-17T07:09:53Z",
       "dependency": {
         "from": "0.12.1",
@@ -663,7 +873,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update helm release valkey to v1",
-      "updatedAt": "2026-12-01T20:47:16Z",
+      "updatedAt": "2026-12-03T04:30:26Z",
       "url": "https://github.com/duynhlab/homelab/pull/1570",
       "verdict": null
     },
@@ -693,7 +903,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update postgres docker tag to v18.7",
-      "updatedAt": "2026-11-29T01:55:08Z",
+      "updatedAt": "2026-12-03T04:29:27Z",
       "url": "https://github.com/duynhlab/homelab/pull/1567",
       "verdict": null
     },
@@ -723,7 +933,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update helm release kyverno to v3.10.0",
-      "updatedAt": "2026-11-29T01:54:47Z",
+      "updatedAt": "2026-12-03T04:28:54Z",
       "url": "https://github.com/duynhlab/homelab/pull/1565",
       "verdict": null
     },
@@ -754,7 +964,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update ghcr.io/cloudnative-pg/postgresql docker tag to v18.7",
-      "updatedAt": "2026-11-29T01:54:43Z",
+      "updatedAt": "2026-12-03T04:28:45Z",
       "url": "https://github.com/duynhlab/homelab/pull/1563",
       "verdict": null
     },
@@ -784,7 +994,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update envoyproxy/gateway docker tag to v1.10.0",
-      "updatedAt": "2026-11-29T01:54:38Z",
+      "updatedAt": "2026-12-03T04:28:31Z",
       "url": "https://github.com/duynhlab/homelab/pull/1535",
       "verdict": null
     },
@@ -814,7 +1024,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update docker.io/envoyproxy/gateway-helm docker tag to v1.10.0",
-      "updatedAt": "2026-11-29T01:54:33Z",
+      "updatedAt": "2026-12-03T04:28:25Z",
       "url": "https://github.com/duynhlab/homelab/pull/1534",
       "verdict": null
     },
@@ -844,7 +1054,7 @@
       "state": "open",
       "summary": null,
       "title": "chore(deps): update ghcr.io/pgdogdev/pgdog docker tag to v0.1.66",
-      "updatedAt": "2026-11-29T01:53:50Z",
+      "updatedAt": "2026-12-03T04:27:37Z",
       "url": "https://github.com/duynhlab/homelab/pull/1410",
       "verdict": null
     },
@@ -943,7 +1153,7 @@
         "ci"
       ],
       "bucket": "merged",
-      "ci": "SUCCESS",
+      "ci": null,
       "createdAt": "2026-11-25T05:48:42Z",
       "dependency": {
         "from": "v4.1.3",
@@ -973,7 +1183,7 @@
         "platform"
       ],
       "bucket": "merged",
-      "ci": "SUCCESS",
+      "ci": null,
       "createdAt": "2026-11-25T05:48:27Z",
       "dependency": {
         "from": "2.42.1",
@@ -1003,7 +1213,7 @@
         "local-stack"
       ],
       "bucket": "merged",
-      "ci": "SUCCESS",
+      "ci": null,
       "createdAt": "2026-11-25T05:48:00Z",
       "dependency": {
         "from": "2.42.1",
@@ -1508,7 +1718,7 @@
         "ci"
       ],
       "bucket": "merged",
-      "ci": "SUCCESS",
+      "ci": null,
       "createdAt": "2026-11-17T07:08:44Z",
       "dependency": {
         "from": "v46.3.14",
@@ -2442,66 +2652,6 @@
       "title": "chore(deps): update dependency grafana/clickhouse-datasource to v4.23.5",
       "updatedAt": "2026-11-12T02:40:23Z",
       "url": "https://github.com/duynhlab/homelab/pull/1469",
-      "verdict": null
-    },
-    {
-      "areas": [
-        "local-stack"
-      ],
-      "bucket": "merged",
-      "ci": null,
-      "createdAt": "2026-10-31T12:28:09Z",
-      "dependency": {
-        "from": "0.60.0-alpine",
-        "name": "timberio/vector",
-        "sourceUrl": "https://github.com/vectordotdev/vector",
-        "to": "0.61.0-alpine",
-        "updateType": "minor"
-      },
-      "holdReason": null,
-      "impact": null,
-      "labels": [
-        "size/XS"
-      ],
-      "mergeable": "UNKNOWN",
-      "number": 1468,
-      "reviewedAt": null,
-      "reviewState": "missing",
-      "state": "merged",
-      "summary": null,
-      "title": "chore(deps): update timberio/vector docker tag to v0.61.0",
-      "updatedAt": "2026-11-03T03:24:28Z",
-      "url": "https://github.com/duynhlab/homelab/pull/1468",
-      "verdict": null
-    },
-    {
-      "areas": [
-        "platform"
-      ],
-      "bucket": "merged",
-      "ci": null,
-      "createdAt": "2026-10-31T12:28:04Z",
-      "dependency": {
-        "from": "0.60.0",
-        "name": "vector",
-        "sourceUrl": "https://vector.dev/",
-        "to": "0.61.0",
-        "updateType": "minor"
-      },
-      "holdReason": null,
-      "impact": null,
-      "labels": [
-        "size/XS"
-      ],
-      "mergeable": "UNKNOWN",
-      "number": 1467,
-      "reviewedAt": null,
-      "reviewState": "missing",
-      "state": "merged",
-      "summary": null,
-      "title": "chore(deps): update helm release vector to v0.61.0",
-      "updatedAt": "2026-11-03T03:43:12Z",
-      "url": "https://github.com/duynhlab/homelab/pull/1467",
       "verdict": null
     },
     {

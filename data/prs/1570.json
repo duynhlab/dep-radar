@@ -4,8 +4,8 @@
   ],
   "author": "renovate",
   "branch": "renovate/valkey-1.x",
-  "bucket": "blocked",
-  "ci": "FAILURE",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
   "closedAt": null,
   "createdAt": "2026-11-17T07:09:53Z",
   "dependency": {
@@ -18,7 +18,7 @@
   "files": [
     "kubernetes/infra/controllers/caching/valkey/helmrelease.yaml"
   ],
-  "headSha": "b3a56de522fa7d96f6d7983a84b9a556d6496234",
+  "headSha": "69dafdcf2cbed9387873333338554fe06c2a0663",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-02T12:32:35.208Z",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
   "title": "chore(deps): update helm release valkey to v1",
-  "updatedAt": "2026-12-01T20:47:16Z",
+  "updatedAt": "2026-12-03T04:30:26Z",
   "url": "https://github.com/duynhlab/homelab/pull/1570"
 }

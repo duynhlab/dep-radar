@@ -18,7 +18,7 @@
   "files": [
     "kubernetes/clusters/local/sources/oci/envoy-gateway-oci.yaml"
   ],
-  "headSha": "b682462ea634c32cb8618030b1bc4298ed01c226",
+  "headSha": "530e22cca3d0947825e5c21708c6af8535e6bde7",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-29T10:39:37.184Z",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
   "title": "chore(deps): update docker.io/envoyproxy/gateway-helm docker tag to v1.10.0",
-  "updatedAt": "2026-11-29T01:54:33Z",
+  "updatedAt": "2026-12-03T04:28:25Z",
   "url": "https://github.com/duynhlab/homelab/pull/1534"
 }

@@ -18,7 +18,7 @@
   "files": [
     "local-stack/compose.yaml"
   ],
-  "headSha": "f2143c7099b99a183c3d59e3094f1ad2a21806c1",
+  "headSha": "42e5676fe1c7d174aa0d220b0a009359d453ad58",
   "isDraft": false,
   "labels": [
     "size/XS"
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-11-29T10:39:37.184Z",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
   "title": "chore(deps): update envoyproxy/gateway docker tag to v1.10.0",
-  "updatedAt": "2026-11-29T01:54:38Z",
+  "updatedAt": "2026-12-03T04:28:31Z",
   "url": "https://github.com/duynhlab/homelab/pull/1535"
 }

@@ -23,7 +23,7 @@
     "local-stack/compose.analytics.yaml",
     "local-stack/compose.yaml"
   ],
-  "headSha": "abd2377c81aec3536a8cac181a1475b37e2c5f41",
+  "headSha": "af46e4aedd6ec387d42b27b339b4cdf1cc31e819",
   "isDraft": false,
   "labels": [
     "size/S"
@@ -39,8 +39,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-02T12:32:35.208Z",
+  "syncedAt": "2026-12-03T16:41:30.739Z",
   "title": "chore(deps): update clickhouse/clickhouse-server docker tag to v26.11",
-  "updatedAt": "2026-12-01T20:47:10Z",
+  "updatedAt": "2026-12-03T04:28:10Z",
   "url": "https://github.com/duynhlab/homelab/pull/1597"
 }
