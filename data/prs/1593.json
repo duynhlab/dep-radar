@@ -5,9 +5,9 @@
   ],
   "author": "renovate",
   "branch": "renovate/grafana-monorepo",
-  "bucket": "waiting",
+  "bucket": "merged",
   "ci": "SUCCESS",
-  "closedAt": null,
+  "closedAt": "2026-12-04T09:53:11Z",
   "createdAt": "2026-11-25T05:48:21Z",
   "dependency": {
     "from": "13.3.1",
@@ -25,8 +25,8 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "MERGEABLE",
-  "mergedAt": null,
+  "mergeable": "UNKNOWN",
+  "mergedAt": "2026-12-04T09:53:11Z",
   "notesTruncated": false,
   "number": 1593,
   "releaseNotesMarkdown": "### grafana/grafana\n\n### [`v13.3.2`](https://redirect.github.com/grafana/grafana/blob/HEAD/CHANGELOG.md#1332-2026-11-24)\n\n##### Security\n\n- Security: Fix CVE-2026-107561\n- Security: Fix CVE-2026-88960\n\n##### Features and enhancements\n\n- **Provisioning:** Preserve existing folder identities when creating children [#&#8203;137552](https://redirect.github.com/grafana/grafana/pull/137552), [@&#8203;grafana-writer\\[bot\\]](https://redirect.github.com/grafana-writer\\[bot])\n\n<!-- 13.3.2 END -->\n\n<!-- 13.3.1 START -->",
@@ -35,9 +35,9 @@
   "reviewError": null,
   "reviewState": "missing",
   "schemaVersion": 1,
-  "state": "open",
-  "syncedAt": "2026-12-03T16:41:30.739Z",
+  "state": "merged",
+  "syncedAt": "2026-12-04T13:43:02.069Z",
   "title": "chore(deps): update grafana/grafana docker tag to v13.3.2",
-  "updatedAt": "2026-12-03T04:27:43Z",
+  "updatedAt": "2026-12-04T09:53:14Z",
   "url": "https://github.com/duynhlab/homelab/pull/1593"
 }

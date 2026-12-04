@@ -5,9 +5,9 @@
   ],
   "author": "renovate",
   "branch": "renovate/otel-opentelemetry-collector-contrib-0.x",
-  "bucket": "waiting",
+  "bucket": "merged",
   "ci": "SUCCESS",
-  "closedAt": null,
+  "closedAt": "2026-12-04T09:50:28Z",
   "createdAt": "2026-11-27T05:45:33Z",
   "dependency": {
     "from": "0.165.0",
@@ -25,8 +25,8 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "MERGEABLE",
-  "mergedAt": null,
+  "mergeable": "UNKNOWN",
+  "mergedAt": "2026-12-04T09:50:28Z",
   "notesTruncated": false,
   "number": 1614,
   "releaseNotesMarkdown": "### open-telemetry/opentelemetry-collector-releases (otel/opentelemetry-collector-contrib)\n\n### [`v0.166.0`](https://redirect.github.com/open-telemetry/opentelemetry-collector-releases/blob/HEAD/CHANGELOG.md#v01660)\n\n[Compare Source](https://redirect.github.com/open-telemetry/opentelemetry-collector-releases/compare/v0.165.0...v0.166.0)\n\n##### 💡 Enhancements 💡\n\n- `all`: Generate config schema for each distribution ([#&#8203;1757](https://redirect.github.com/open-telemetry/opentelemetry-collector-releases/issues/1757))\n- `otelcol-k8s`: Add Windows binaries for 386 and arm64. Windows container images stay amd64 only. ([#&#8203;412](https://redirect.github.com/open-telemetry/opentelemetry-collector-releases/issues/412))",
@@ -35,9 +35,9 @@
   "reviewError": null,
   "reviewState": "missing",
   "schemaVersion": 1,
-  "state": "open",
-  "syncedAt": "2026-12-03T16:41:30.739Z",
+  "state": "merged",
+  "syncedAt": "2026-12-04T13:43:02.069Z",
   "title": "chore(deps): update otel/opentelemetry-collector-contrib docker tag to v0.166.0",
-  "updatedAt": "2026-12-03T04:29:17Z",
+  "updatedAt": "2026-12-04T09:50:31Z",
   "url": "https://github.com/duynhlab/homelab/pull/1614"
 }

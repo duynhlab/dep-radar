@@ -4,9 +4,9 @@
   ],
   "author": "renovate",
   "branch": "renovate/public.ecr.aws-aws-cli-aws-cli-2.x",
-  "bucket": "waiting",
+  "bucket": "merged",
   "ci": "SUCCESS",
-  "closedAt": null,
+  "closedAt": "2026-12-04T09:47:26Z",
   "createdAt": "2026-12-03T04:10:53Z",
   "dependency": {
     "from": "2.42.5",
@@ -24,8 +24,8 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "MERGEABLE",
-  "mergedAt": null,
+  "mergeable": "UNKNOWN",
+  "mergedAt": "2026-12-04T09:47:26Z",
   "notesTruncated": false,
   "number": 1632,
   "releaseNotesMarkdown": null,
@@ -34,9 +34,9 @@
   "reviewError": null,
   "reviewState": "missing",
   "schemaVersion": 1,
-  "state": "open",
-  "syncedAt": "2026-12-03T16:41:30.739Z",
+  "state": "merged",
+  "syncedAt": "2026-12-04T13:43:02.069Z",
   "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.43.2",
-  "updatedAt": "2026-12-03T04:29:31Z",
+  "updatedAt": "2026-12-04T09:47:28Z",
   "url": "https://github.com/duynhlab/homelab/pull/1632"
 }

@@ -4,26 +4,26 @@
   ],
   "author": "renovate",
   "branch": "renovate/clickhouse-clickhouse-server-26.10",
-  "bucket": "waiting",
+  "bucket": "closed",
   "ci": "SUCCESS",
-  "closedAt": null,
+  "closedAt": "2026-12-04T09:56:13Z",
   "createdAt": "2026-11-23T00:22:43Z",
   "dependency": {
     "from": "60bb5a5",
     "name": "clickhouse/clickhouse-server",
     "sourceUrl": null,
-    "to": "94168ab",
+    "to": "20f5e9f",
     "updateType": "digest"
   },
   "files": [
     "local-stack/compose.analytics.yaml"
   ],
-  "headSha": "6c4168ebf7ee69d0bec141effc3a0e944729f50f",
+  "headSha": "bd077273612db5fe1158055e8782d6363d00f70d",
   "isDraft": false,
   "labels": [
     "size/XS"
   ],
-  "mergeable": "MERGEABLE",
+  "mergeable": "CONFLICTING",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1590,
@@ -33,9 +33,9 @@
   "reviewError": null,
   "reviewState": "missing",
   "schemaVersion": 1,
-  "state": "open",
-  "syncedAt": "2026-12-03T16:41:30.739Z",
-  "title": "chore(deps): update clickhouse/clickhouse-server:26.10 docker digest to 94168ab",
-  "updatedAt": "2026-12-03T04:27:27Z",
+  "state": "closed",
+  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "title": "chore(deps): update clickhouse/clickhouse-server:26.10 docker digest to 20f5e9f - autoclosed",
+  "updatedAt": "2026-12-04T09:56:18Z",
   "url": "https://github.com/duynhlab/homelab/pull/1590"
 }

@@ -4,9 +4,9 @@
   ],
   "author": "renovate",
   "branch": "renovate/rustfs-rustfs-1.x",
-  "bucket": "waiting",
+  "bucket": "merged",
   "ci": "SUCCESS",
-  "closedAt": null,
+  "closedAt": "2026-12-04T09:51:00Z",
   "createdAt": "2026-11-27T05:44:44Z",
   "dependency": {
     "from": "1.0.6",
@@ -23,8 +23,8 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "MERGEABLE",
-  "mergedAt": null,
+  "mergeable": "UNKNOWN",
+  "mergedAt": "2026-12-04T09:51:00Z",
   "notesTruncated": false,
   "number": 1613,
   "releaseNotesMarkdown": null,
@@ -33,9 +33,9 @@
   "reviewError": null,
   "reviewState": "missing",
   "schemaVersion": 1,
-  "state": "open",
-  "syncedAt": "2026-12-03T16:41:30.739Z",
+  "state": "merged",
+  "syncedAt": "2026-12-04T13:43:02.069Z",
   "title": "chore(deps): update rustfs/rustfs docker tag to v1.0.7",
-  "updatedAt": "2026-12-03T04:27:53Z",
+  "updatedAt": "2026-12-04T09:51:03Z",
   "url": "https://github.com/duynhlab/homelab/pull/1613"
 }

@@ -4,9 +4,9 @@
   ],
   "author": "renovate",
   "branch": "renovate/amazon-aws-cli-2.x",
-  "bucket": "waiting",
+  "bucket": "merged",
   "ci": "SUCCESS",
-  "closedAt": null,
+  "closedAt": "2026-12-04T09:47:46Z",
   "createdAt": "2026-12-03T04:09:51Z",
   "dependency": {
     "from": "2.42.5",
@@ -23,8 +23,8 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "MERGEABLE",
-  "mergedAt": null,
+  "mergeable": "UNKNOWN",
+  "mergedAt": "2026-12-04T09:47:46Z",
   "notesTruncated": false,
   "number": 1627,
   "releaseNotesMarkdown": null,
@@ -33,9 +33,9 @@
   "reviewError": null,
   "reviewState": "missing",
   "schemaVersion": 1,
-  "state": "open",
-  "syncedAt": "2026-12-03T16:41:30.739Z",
+  "state": "merged",
+  "syncedAt": "2026-12-04T13:43:02.069Z",
   "title": "chore(deps): update amazon/aws-cli docker tag to v2.43.2",
-  "updatedAt": "2026-12-03T04:27:57Z",
+  "updatedAt": "2026-12-04T09:47:49Z",
   "url": "https://github.com/duynhlab/homelab/pull/1627"
 }
