@@ -29,7 +29,7 @@
   "labels": [
     "size/S"
   ],
-  "mergeable": "UNKNOWN",
+  "mergeable": "MERGEABLE",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1587,
@@ -40,7 +40,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-05T10:55:07.437Z",
+  "syncedAt": "2026-12-05T21:56:58.839Z",
   "title": "chore(deps): update ghcr.io/cloudnative-pg/postgresql docker tag to v19",
   "updatedAt": "2026-12-05T03:25:33Z",
   "url": "https://github.com/duynhlab/homelab/pull/1587"

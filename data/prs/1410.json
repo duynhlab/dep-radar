@@ -23,7 +23,7 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "UNKNOWN",
+  "mergeable": "MERGEABLE",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1410,
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "syncedAt": "2026-12-05T21:56:58.839Z",
   "title": "chore(deps): update ghcr.io/pgdogdev/pgdog docker tag to v0.1.67",
   "updatedAt": "2026-12-03T19:59:54Z",
   "url": "https://github.com/duynhlab/homelab/pull/1410"
