@@ -1,12 +1,13 @@
 {
   "areas": [
-    "platform"
+    "platform",
+    "ci"
   ],
   "author": "renovate",
   "branch": "renovate/kyverno-3.x",
-  "bucket": "waiting",
+  "bucket": "merged",
   "ci": "SUCCESS",
-  "closedAt": null,
+  "closedAt": "2026-12-05T02:36:44Z",
   "createdAt": "2026-11-17T07:09:21Z",
   "dependency": {
     "from": "3.9.2",
@@ -16,15 +17,16 @@
     "updateType": "minor"
   },
   "files": [
+    ".github/workflows/ci.yml",
     "kubernetes/infra/controllers/kyverno/helmrelease.yaml"
   ],
-  "headSha": "3cddb790cff46143d976d4d8848702d5deb79005",
+  "headSha": "4081a23115841ca641ec07c25e8ef7070d5255da",
   "isDraft": false,
   "labels": [
     "size/XS"
   ],
   "mergeable": "UNKNOWN",
-  "mergedAt": null,
+  "mergedAt": "2026-12-05T02:36:44Z",
   "notesTruncated": false,
   "number": 1565,
   "releaseNotesMarkdown": null,
@@ -33,9 +35,9 @@
   "reviewError": null,
   "reviewState": "missing",
   "schemaVersion": 1,
-  "state": "open",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "state": "merged",
+  "syncedAt": "2026-12-05T10:55:07.437Z",
   "title": "chore(deps): update helm release kyverno to v3.10.0",
-  "updatedAt": "2026-12-04T09:54:42Z",
+  "updatedAt": "2026-12-05T02:36:46Z",
   "url": "https://github.com/duynhlab/homelab/pull/1565"
 }

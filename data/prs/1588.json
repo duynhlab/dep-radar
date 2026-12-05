@@ -9,7 +9,7 @@
   "closedAt": null,
   "createdAt": "2026-11-22T13:42:19Z",
   "dependency": {
-    "from": "18.6-trixie",
+    "from": "18.7-trixie",
     "name": "postgres",
     "sourceUrl": "https://hub.docker.com/_/postgres",
     "to": "19.0-trixie",
@@ -19,7 +19,7 @@
     "local-stack/analytics/postgres/Dockerfile",
     "local-stack/compose.yaml"
   ],
-  "headSha": "8b6468160084b2fb25a51e7637ca5e15f40393e6",
+  "headSha": "7a3370e7e7a08d339ed52b52e355b0fe15e7d095",
   "isDraft": false,
   "labels": [
     "size/S"
@@ -35,8 +35,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "syncedAt": "2026-12-05T10:55:07.437Z",
   "title": "chore(deps): update postgres docker tag to v19",
-  "updatedAt": "2026-12-04T09:54:52Z",
+  "updatedAt": "2026-12-05T03:25:43Z",
   "url": "https://github.com/duynhlab/homelab/pull/1588"
 }

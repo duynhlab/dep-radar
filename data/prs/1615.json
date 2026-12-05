@@ -5,7 +5,7 @@
   "author": "renovate",
   "branch": "renovate/renovatebot-github-action-47.x",
   "bucket": "closed",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-11-27T11:54:01Z",
   "createdAt": "2026-11-27T05:46:34Z",
   "dependency": {
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "closed",
-  "syncedAt": "2026-11-27T22:46:51.021Z",
+  "syncedAt": "2026-12-05T10:55:07.437Z",
   "title": "chore(deps): update renovatebot/github-action action to v47 - autoclosed",
   "updatedAt": "2026-11-27T11:54:07Z",
   "url": "https://github.com/duynhlab/homelab/pull/1615"

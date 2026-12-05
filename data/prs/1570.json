@@ -1,12 +1,13 @@
 {
   "areas": [
-    "platform"
+    "platform",
+    "docs"
   ],
   "author": "renovate",
   "branch": "renovate/valkey-1.x",
-  "bucket": "waiting",
+  "bucket": "merged",
   "ci": "SUCCESS",
-  "closedAt": null,
+  "closedAt": "2026-12-05T03:05:45Z",
   "createdAt": "2026-11-17T07:09:53Z",
   "dependency": {
     "from": "0.12.1",
@@ -16,15 +17,16 @@
     "updateType": "major"
   },
   "files": [
+    "docs/caching/README.md",
     "kubernetes/infra/controllers/caching/valkey/helmrelease.yaml"
   ],
-  "headSha": "69dafdcf2cbed9387873333338554fe06c2a0663",
+  "headSha": "e70c405d4b389dd776cd8c21958b09d980d80368",
   "isDraft": false,
   "labels": [
-    "size/XS"
+    "size/S"
   ],
   "mergeable": "UNKNOWN",
-  "mergedAt": null,
+  "mergedAt": "2026-12-05T03:05:45Z",
   "notesTruncated": false,
   "number": 1570,
   "releaseNotesMarkdown": "### valkey-io/valkey-helm (valkey)\n\n### [`v1.1.0`](https://redirect.github.com/valkey-io/valkey-helm/releases/tag/valkey-1.1.0)\n\n[Compare Source](https://redirect.github.com/valkey-io/valkey-helm/compare/valkey-1.0.0...valkey-1.1.0)\n\nValkey, an open source, high-performance in-memory datastore\n\n#### What's Changed\n\n- Serialize Release Charts runs by [@&#8203;sgissi](https://redirect.github.com/sgissi) in [#&#8203;363](https://redirect.github.com/valkey-io/valkey-helm/pull/363)\n- feat(valkey): allow setting trafficDistribution on the HAProxy and read services by [@&#8203;LucasPabl0](https://redirect.github.com/LucasPabl0) in [#&#8203;342](https://redirect.github.com/valkey-io/valkey-helm/pull/342)\n- Update valkey chart to appVersion 9.2.1 by [@&#8203;valkeyrie-ops](https://redirect.github.com/valkeyrie-ops)\\[bot] in [#&#8203;353](https://redirect.github.com/valkey-io/valkey-helm/pull/353)\n\n#### New Contributors\n\n- [@&#8203;LucasPabl0](https://redirect.github.com/LucasPabl0) made their first contribution in [#&#8203;342](https://redirect.github.com/valkey-io/valkey-helm/pull/342)\n- [@&#8203;valkeyrie-ops](https://redirect.github.com/valkeyrie-ops)\\[bot] made their first contribution in [#&#8203;353](https://redirect.github.com/valkey-io/valkey-helm/pull/353)\n\n**Full Changelog**: <https://github.com/valkey-io/valkey-helm/compare/valkey-operator-0.10.1...valkey-1.1.0>\n\n### [`v1.0.0`](https://redirect.github.com/valkey-io/valkey-helm/releases/tag/valkey-1.0.0)\n\n[Compare Source](https://redirect.github.com/valkey-io/valkey-helm/compare/valkey-0.12.1...valkey-1.0.0)\n\nValkey, an open source, high-performance in-memory datastore\n\n#### What's Changed\n\n- Release 1.0.0 GA by [@&#8203;sgissi](https://redirect.github.com/sgissi) in [#&#8203;326](https://redirect.github.com/valkey-io/valkey-helm/pull/326)\n\n**Full Changelog**: <https://github.com/valkey-io/valkey-helm/compare/valkey-operator-0.9.0...valkey-1.0.0>",
@@ -33,9 +35,9 @@
   "reviewError": null,
   "reviewState": "missing",
   "schemaVersion": 1,
-  "state": "open",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "state": "merged",
+  "syncedAt": "2026-12-05T10:55:07.437Z",
   "title": "chore(deps): update helm release valkey to v1",
-  "updatedAt": "2026-12-04T09:54:46Z",
+  "updatedAt": "2026-12-05T03:05:48Z",
   "url": "https://github.com/duynhlab/homelab/pull/1570"
 }

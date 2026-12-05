@@ -5,9 +5,9 @@
   ],
   "author": "renovate",
   "branch": "renovate/ghcr.io-cloudnative-pg-postgresql-18.x",
-  "bucket": "waiting",
+  "bucket": "merged",
   "ci": "SUCCESS",
-  "closedAt": null,
+  "closedAt": "2026-12-05T03:23:41Z",
   "createdAt": "2026-11-17T07:09:11Z",
   "dependency": {
     "from": "18.6-system-trixie",
@@ -24,13 +24,13 @@
     "kubernetes/infra/configs/databases/clusters/product-db/cdc/bootstrap.yaml",
     "kubernetes/infra/configs/databases/clusters/product-db/restore-cluster-example.yaml"
   ],
-  "headSha": "8b8ac2f189f522401d91ff0660025b3305cb26bc",
+  "headSha": "8e10ad02439edab90d98bb37ee129f40ca925dc3",
   "isDraft": false,
   "labels": [
     "size/S"
   ],
   "mergeable": "UNKNOWN",
-  "mergedAt": null,
+  "mergedAt": "2026-12-05T03:23:41Z",
   "notesTruncated": false,
   "number": 1563,
   "releaseNotesMarkdown": null,
@@ -39,9 +39,9 @@
   "reviewError": null,
   "reviewState": "missing",
   "schemaVersion": 1,
-  "state": "open",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "state": "merged",
+  "syncedAt": "2026-12-05T10:55:07.437Z",
   "title": "chore(deps): update ghcr.io/cloudnative-pg/postgresql docker tag to v18.7",
-  "updatedAt": "2026-12-04T09:54:48Z",
+  "updatedAt": "2026-12-05T03:23:43Z",
   "url": "https://github.com/duynhlab/homelab/pull/1563"
 }

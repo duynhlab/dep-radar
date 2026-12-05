@@ -4,9 +4,9 @@
   ],
   "author": "renovate",
   "branch": "renovate/grafana-pyroscope-2.x",
-  "bucket": "waiting",
+  "bucket": "merged",
   "ci": "SUCCESS",
-  "closedAt": null,
+  "closedAt": "2026-12-05T02:36:39Z",
   "createdAt": "2026-12-03T04:10:22Z",
   "dependency": {
     "from": "2.4.4",
@@ -24,7 +24,7 @@
     "size/XS"
   ],
   "mergeable": "UNKNOWN",
-  "mergedAt": null,
+  "mergedAt": "2026-12-05T02:36:39Z",
   "notesTruncated": false,
   "number": 1629,
   "releaseNotesMarkdown": null,
@@ -33,9 +33,9 @@
   "reviewError": null,
   "reviewState": "missing",
   "schemaVersion": 1,
-  "state": "open",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "state": "merged",
+  "syncedAt": "2026-12-05T10:55:07.437Z",
   "title": "chore(deps): update grafana/pyroscope docker tag to v2.5.1",
-  "updatedAt": "2026-12-04T09:54:38Z",
+  "updatedAt": "2026-12-05T02:36:41Z",
   "url": "https://github.com/duynhlab/homelab/pull/1629"
 }
