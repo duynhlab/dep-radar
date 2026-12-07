@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:57:49.677Z",
+  "generatedAt": "2026-12-07T11:45:51.221Z",
   "prs": [
     {
       "areas": [
@@ -20,7 +20,7 @@
       "labels": [
         "size/S"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1588,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -51,7 +51,7 @@
       "labels": [
         "size/S"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1587,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -81,7 +81,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1410,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -90,6 +90,37 @@
       "title": "chore(deps): update ghcr.io/pgdogdev/pgdog docker tag to v0.1.67",
       "updatedAt": "2026-12-03T19:59:54Z",
       "url": "https://github.com/duynhlab/homelab/pull/1410",
+      "verdict": null
+    },
+    {
+      "areas": [
+        "platform",
+        "local-stack"
+      ],
+      "bucket": "merged",
+      "ci": "SUCCESS",
+      "createdAt": "2026-12-07T06:04:55Z",
+      "dependency": {
+        "from": "2.58.1",
+        "name": "temporalio/ui",
+        "sourceUrl": "https://github.com/temporalio/ui-server",
+        "to": "2.59.0",
+        "updateType": "minor"
+      },
+      "holdReason": null,
+      "impact": null,
+      "labels": [
+        "size/XS"
+      ],
+      "mergeable": "UNKNOWN",
+      "number": 1641,
+      "reviewedAt": null,
+      "reviewState": "missing",
+      "state": "merged",
+      "summary": null,
+      "title": "chore(deps): update temporalio/ui docker tag to v2.59.0",
+      "updatedAt": "2026-12-07T06:06:19Z",
+      "url": "https://github.com/duynhlab/homelab/pull/1641",
       "verdict": null
     },
     {

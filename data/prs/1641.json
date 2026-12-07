@@ -1,0 +1,43 @@
+{
+  "areas": [
+    "platform",
+    "local-stack"
+  ],
+  "author": "renovate",
+  "branch": "renovate/temporalio-ui-2.x",
+  "bucket": "merged",
+  "ci": "SUCCESS",
+  "closedAt": "2026-12-07T06:06:17Z",
+  "createdAt": "2026-12-07T06:04:55Z",
+  "dependency": {
+    "from": "2.58.1",
+    "name": "temporalio/ui",
+    "sourceUrl": "https://github.com/temporalio/ui-server",
+    "to": "2.59.0",
+    "updateType": "minor"
+  },
+  "files": [
+    "kubernetes/infra/controllers/temporal/helmrelease.yaml",
+    "local-stack/compose.yaml"
+  ],
+  "headSha": "005470aa515baa21565290d867277628fa100142",
+  "isDraft": false,
+  "labels": [
+    "size/XS"
+  ],
+  "mergeable": "UNKNOWN",
+  "mergedAt": "2026-12-07T06:06:17Z",
+  "notesTruncated": false,
+  "number": 1641,
+  "releaseNotesMarkdown": "### temporalio/ui-server (temporalio/ui)\n\n### [`v2.59.0`](https://redirect.github.com/temporalio/ui-server/releases/tag/v2.59.0)\n\n[Compare Source](https://redirect.github.com/temporalio/ui-server/compare/v2.58.1...v2.59.0)\n\nRelease synced from [ui@v2.59.0](https://redirect.github.com/temporalio/ui/releases/tag/v2.59.0)\n\n**Full Changelog**: <https://github.com/temporalio/ui-server/compare/v2.58.1...v2.59.0>",
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "merged",
+  "syncedAt": "2026-12-07T11:45:51.221Z",
+  "title": "chore(deps): update temporalio/ui docker tag to v2.59.0",
+  "updatedAt": "2026-12-07T06:06:19Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1641"
+}
