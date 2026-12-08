@@ -24,12 +24,12 @@
     "kubernetes/infra/configs/databases/clusters/product-db/cdc/bootstrap.yaml",
     "kubernetes/infra/configs/databases/clusters/product-db/restore-cluster-example.yaml"
   ],
-  "headSha": "3a3b0acc6b57a932707346c4fdb448b4e4e0c272",
+  "headSha": "b22d3c1aeb9f997b2b98d82872467076dc43cfce",
   "isDraft": false,
   "labels": [
     "size/S"
   ],
-  "mergeable": "UNKNOWN",
+  "mergeable": "MERGEABLE",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1587,
@@ -40,8 +40,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-07T11:45:51.221Z",
+  "syncedAt": "2026-12-08T03:39:19.633Z",
   "title": "chore(deps): update ghcr.io/cloudnative-pg/postgresql docker tag to v19",
-  "updatedAt": "2026-12-05T03:25:33Z",
+  "updatedAt": "2026-12-08T02:35:38Z",
   "url": "https://github.com/duynhlab/homelab/pull/1587"
 }
