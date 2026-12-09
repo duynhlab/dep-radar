@@ -24,7 +24,7 @@
   "labels": [
     "size/S"
   ],
-  "mergeable": "MERGEABLE",
+  "mergeable": "UNKNOWN",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1588,
@@ -35,7 +35,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-08T03:39:19.633Z",
+  "syncedAt": "2026-12-09T00:50:34.536Z",
   "title": "chore(deps): update postgres docker tag to v19",
   "updatedAt": "2026-12-05T03:25:43Z",
   "url": "https://github.com/duynhlab/homelab/pull/1588"
