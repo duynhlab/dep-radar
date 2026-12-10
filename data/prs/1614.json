@@ -6,7 +6,7 @@
   "author": "renovate",
   "branch": "renovate/otel-opentelemetry-collector-contrib-0.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-04T09:50:28Z",
   "createdAt": "2026-11-27T05:45:33Z",
   "dependency": {
@@ -36,7 +36,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "syncedAt": "2026-12-10T16:59:17.763Z",
   "title": "chore(deps): update otel/opentelemetry-collector-contrib docker tag to v0.166.0",
   "updatedAt": "2026-12-04T09:50:31Z",
   "url": "https://github.com/duynhlab/homelab/pull/1614"

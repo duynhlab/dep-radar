@@ -5,7 +5,7 @@
   "author": "renovate",
   "branch": "renovate/timberio-vector-0.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-04T09:46:50Z",
   "createdAt": "2026-12-03T04:11:02Z",
   "dependency": {
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "syncedAt": "2026-12-10T16:59:17.763Z",
   "title": "chore(deps): update timberio/vector docker tag to v0.63.0",
   "updatedAt": "2026-12-04T09:46:53Z",
   "url": "https://github.com/duynhlab/homelab/pull/1633"

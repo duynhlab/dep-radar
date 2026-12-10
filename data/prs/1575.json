@@ -5,7 +5,7 @@
   "author": "renovate",
   "branch": "renovate/registry.k8s.io-git-sync-git-sync-4.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-04T09:54:00Z",
   "createdAt": "2026-11-18T06:17:26Z",
   "dependency": {
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "syncedAt": "2026-12-10T16:59:17.763Z",
   "title": "chore(deps): update registry.k8s.io/git-sync/git-sync docker tag to v4.8.1",
   "updatedAt": "2026-12-04T09:54:01Z",
   "url": "https://github.com/duynhlab/homelab/pull/1575"

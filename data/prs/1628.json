@@ -5,7 +5,7 @@
   "author": "renovate",
   "branch": "renovate/floci-floci-2.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-04T09:48:03Z",
   "createdAt": "2026-12-03T04:10:13Z",
   "dependency": {
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "syncedAt": "2026-12-10T16:59:17.763Z",
   "title": "chore(deps): update floci/floci docker tag to v2.6.0",
   "updatedAt": "2026-12-04T09:48:06Z",
   "url": "https://github.com/duynhlab/homelab/pull/1628"

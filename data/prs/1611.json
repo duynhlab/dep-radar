@@ -5,7 +5,7 @@
   "author": "renovate",
   "branch": "renovate/rustfs-1.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-04T09:51:17Z",
   "createdAt": "2026-11-27T05:44:34Z",
   "dependency": {
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "syncedAt": "2026-12-10T16:59:17.763Z",
   "title": "chore(deps): update helm release rustfs to v1.0.7",
   "updatedAt": "2026-12-04T09:51:19Z",
   "url": "https://github.com/duynhlab/homelab/pull/1611"

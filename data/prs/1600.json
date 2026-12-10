@@ -5,7 +5,7 @@
   "author": "renovate",
   "branch": "renovate/victoriametrics-victoria-metrics-1.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-04T09:52:11Z",
   "createdAt": "2026-11-25T05:49:55Z",
   "dependency": {
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "syncedAt": "2026-12-10T16:59:17.763Z",
   "title": "chore(deps): update victoriametrics/victoria-metrics docker tag to v1.157.0",
   "updatedAt": "2026-12-04T09:52:14Z",
   "url": "https://github.com/duynhlab/homelab/pull/1600"

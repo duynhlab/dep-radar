@@ -5,7 +5,7 @@
   "author": "renovate",
   "branch": "renovate/renovatebot-github-action-48.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-04T09:48:30Z",
   "createdAt": "2026-11-29T01:50:02Z",
   "dependency": {
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "syncedAt": "2026-12-10T16:59:17.763Z",
   "title": "chore(deps): update renovatebot/github-action action to v48",
   "updatedAt": "2026-12-04T09:48:33Z",
   "url": "https://github.com/duynhlab/homelab/pull/1621"
