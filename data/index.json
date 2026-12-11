@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:59:17.763Z",
+  "generatedAt": "2026-12-11T18:23:24.835Z",
   "prs": [
     {
       "areas": [
@@ -73,7 +73,7 @@
         "from": "v0.1.61",
         "name": "ghcr.io/pgdogdev/pgdog",
         "sourceUrl": "https://github.com/pgdogdev/pgdog",
-        "to": "0.1.67",
+        "to": "0.1.68",
         "updateType": "patch"
       },
       "holdReason": null,
@@ -87,8 +87,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update ghcr.io/pgdogdev/pgdog docker tag to v0.1.67",
-      "updatedAt": "2026-12-03T19:59:54Z",
+      "title": "chore(deps): update ghcr.io/pgdogdev/pgdog docker tag to v0.1.68",
+      "updatedAt": "2026-12-11T03:30:56Z",
       "url": "https://github.com/duynhlab/homelab/pull/1410",
       "verdict": null
     },
@@ -248,7 +248,7 @@
         "local-stack"
       ],
       "bucket": "merged",
-      "ci": "SUCCESS",
+      "ci": null,
       "createdAt": "2026-12-03T04:10:22Z",
       "dependency": {
         "from": "2.4.4",
@@ -793,7 +793,7 @@
         "local-stack"
       ],
       "bucket": "merged",
-      "ci": "SUCCESS",
+      "ci": null,
       "createdAt": "2026-11-25T05:48:55Z",
       "dependency": {
         "from": "26.10",
@@ -1004,7 +1004,7 @@
         "local-stack"
       ],
       "bucket": "closed",
-      "ci": "SUCCESS",
+      "ci": null,
       "createdAt": "2026-11-23T00:22:43Z",
       "dependency": {
         "from": "60bb5a5",

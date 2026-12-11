@@ -5,7 +5,7 @@
   "author": "renovate",
   "branch": "renovate/clickhouse-clickhouse-server-26.10",
   "bucket": "closed",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-04T09:56:13Z",
   "createdAt": "2026-11-23T00:22:43Z",
   "dependency": {
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "closed",
-  "syncedAt": "2026-12-04T13:43:02.069Z",
+  "syncedAt": "2026-12-11T18:23:24.835Z",
   "title": "chore(deps): update clickhouse/clickhouse-server:26.10 docker digest to 20f5e9f - autoclosed",
   "updatedAt": "2026-12-04T09:56:18Z",
   "url": "https://github.com/duynhlab/homelab/pull/1590"
