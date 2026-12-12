@@ -6,7 +6,7 @@
   "author": "renovate",
   "branch": "renovate/kyverno-3.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-05T02:36:44Z",
   "createdAt": "2026-11-17T07:09:21Z",
   "dependency": {
@@ -36,7 +36,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-05T10:55:07.437Z",
+  "syncedAt": "2026-12-12T17:02:01.515Z",
   "title": "chore(deps): update helm release kyverno to v3.10.0",
   "updatedAt": "2026-12-05T02:36:46Z",
   "url": "https://github.com/duynhlab/homelab/pull/1565"

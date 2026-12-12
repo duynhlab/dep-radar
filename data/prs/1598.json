@@ -6,7 +6,7 @@
   "author": "renovate",
   "branch": "renovate/grafana-clickhouse-datasource",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-05T02:40:31Z",
   "createdAt": "2026-11-25T05:49:01Z",
   "dependency": {
@@ -37,7 +37,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-05T10:55:07.437Z",
+  "syncedAt": "2026-12-12T17:02:01.515Z",
   "title": "chore(deps): update dependency grafana/clickhouse-datasource to v4.25.0",
   "updatedAt": "2026-12-05T02:40:33Z",
   "url": "https://github.com/duynhlab/homelab/pull/1598"

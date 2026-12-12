@@ -5,7 +5,7 @@
   "author": "renovate",
   "branch": "renovate/postgres-19.x",
   "bucket": "waiting",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": null,
   "createdAt": "2026-11-22T13:42:19Z",
   "dependency": {
@@ -35,7 +35,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-10T16:59:17.763Z",
+  "syncedAt": "2026-12-12T17:02:01.515Z",
   "title": "chore(deps): update postgres docker tag to v19",
   "updatedAt": "2026-12-05T03:25:43Z",
   "url": "https://github.com/duynhlab/homelab/pull/1588"

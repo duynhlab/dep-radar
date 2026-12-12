@@ -6,7 +6,7 @@
   "author": "renovate",
   "branch": "renovate/valkey-1.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-05T03:05:45Z",
   "createdAt": "2026-11-17T07:09:53Z",
   "dependency": {
@@ -36,7 +36,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-05T10:55:07.437Z",
+  "syncedAt": "2026-12-12T17:02:01.515Z",
   "title": "chore(deps): update helm release valkey to v1",
   "updatedAt": "2026-12-05T03:05:48Z",
   "url": "https://github.com/duynhlab/homelab/pull/1570"

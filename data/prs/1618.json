@@ -7,7 +7,7 @@
   "author": "renovate",
   "branch": "renovate/grafana-victorialogs-datasource",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-05T02:36:49Z",
   "createdAt": "2026-11-29T01:49:46Z",
   "dependency": {
@@ -39,7 +39,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-05T10:55:07.437Z",
+  "syncedAt": "2026-12-12T17:02:01.515Z",
   "title": "chore(deps): update dependency victoriametrics/victorialogs-datasource to v0.35.0",
   "updatedAt": "2026-12-05T02:36:51Z",
   "url": "https://github.com/duynhlab/homelab/pull/1618"
