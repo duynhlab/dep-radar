@@ -1,0 +1,44 @@
+{
+  "areas": [
+    "monitoring",
+    "local-stack"
+  ],
+  "author": "renovate",
+  "branch": "renovate/grafana-victorialogs-datasource",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
+  "closedAt": null,
+  "createdAt": "2026-12-14T02:37:41Z",
+  "dependency": {
+    "from": "0.35.0",
+    "name": "VictoriaMetrics/victorialogs-datasource",
+    "sourceUrl": "https://github.com/VictoriaMetrics/victorialogs-datasource",
+    "to": "0.36.1",
+    "updateType": "minor"
+  },
+  "files": [
+    "kubernetes/infra/configs/observability/grafana/datasource-victorialogs.yaml",
+    "kubernetes/infra/configs/observability/grafana/grafana.yaml",
+    "local-stack/compose.yaml"
+  ],
+  "headSha": "d026240902aa87d6f8291d8c026a8f452d7b7573",
+  "isDraft": false,
+  "labels": [
+    "size/XS"
+  ],
+  "mergeable": "MERGEABLE",
+  "mergedAt": null,
+  "notesTruncated": false,
+  "number": 1658,
+  "releaseNotesMarkdown": "### VictoriaMetrics/victorialogs-datasource\n\n### [`v0.36.1`](https://redirect.github.com/VictoriaMetrics/victorialogs-datasource/blob/HEAD/CHANGELOG.md#v0361)\n\n[Compare Source](https://redirect.github.com/VictoriaMetrics/victorialogs-datasource/compare/v0.36.0...v0.36.1)\n\n- SECURITY: remove the text of the network error from the `Save & test` message and from the version warning of the query editor. That text names the address of VictoriaLogs. A failed request to VictoriaLogs now gives `could not connect to VictoriaLogs`, and a failed version request gives `VictoriaLogs version could not be fetched`. The plugin writes the error text to the Grafana log at the `debug` level. See [pr #&#8203;816](https://redirect.github.com/VictoriaMetrics/victorialogs-datasource/pull/816).\n\n### [`v0.36.0`](https://redirect.github.com/VictoriaMetrics/victorialogs-datasource/blob/HEAD/CHANGELOG.md#v0360)\n\n[Compare Source](https://redirect.github.com/VictoriaMetrics/victorialogs-datasource/compare/v0.35.0...v0.36.0)\n\n- FEATURE: add the `Download logs` button to the query editor in Explore for `Raw Logs` queries. It saves the full result of the query for the time range that the panel shows as a `JSON Lines` or `CSV` file, without the line limit. See [#&#8203;730](https://redirect.github.com/VictoriaMetrics/victorialogs-datasource/issues/730).\n\n- BUGFIX: apply the stream filters, the filter chips of the query editor and the dashboard ad hoc filters to live tailing. Before, the live stream ignored them and showed all the logs that match the query expression.\n\n- BUGFIX: keep the `extra_filters` and `extra_stream_filters` args from the `Custom query parameters` setting when a query has its own filters. Before, the filters of the query replaced them. VictoriaLogs now gets the two sets and applies both.\n\n- BUGFIX: stop setting the Explore graph style of Grafana to `bars`. A browser that has `bars` from an older plugin version keeps it until the user selects a different style.\n\n- SECURITY: log only the status code of a failed VictoriaLogs request, without the request URL and the response body. The `Save & test` message also has no request path, no query args and no response body. The query editor still shows the error text of a query, and the Grafana plugin SDK writes that text to the log.\n\n- SECURITY: allow only users with the `Admin` role to call VictoriaLogs through the Grafana data source proxy (`/api/datasources/proxy/uid/<uid>/...`). Before this change, each user with access to the datasource could send a proxy request with their own `AccountID` and `ProjectID` headers and read or write the logs of each tenant. The plugin does not use the proxy. A script that calls the proxy with a `Viewer` or `Editor` token now gets the `403` response.",
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "open",
+  "syncedAt": "2026-12-14T17:42:08.149Z",
+  "title": "chore(deps): update dependency victoriametrics/victorialogs-datasource to v0.36.1",
+  "updatedAt": "2026-12-14T02:37:45Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1658"
+}

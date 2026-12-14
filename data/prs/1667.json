@@ -1,0 +1,41 @@
+{
+  "areas": [
+    "terraform"
+  ],
+  "author": "renovate",
+  "branch": "renovate/controlplaneio-fluxcd-flux-operator-bootstrap-kubernetes-0.x",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
+  "closedAt": null,
+  "createdAt": "2026-12-14T02:38:43Z",
+  "dependency": {
+    "from": "0.10.0",
+    "name": "controlplaneio-fluxcd/flux-operator-bootstrap/kubernetes",
+    "sourceUrl": "https://registry.terraform.io/modules/controlplaneio-fluxcd/flux-operator-bootstrap/kubernetes",
+    "to": "0.11.0",
+    "updateType": "minor"
+  },
+  "files": [
+    "terraform/main.tf"
+  ],
+  "headSha": "71e17b817564c08f6d32497714c7eb46426a6b60",
+  "isDraft": false,
+  "labels": [
+    "size/XS"
+  ],
+  "mergeable": "MERGEABLE",
+  "mergedAt": null,
+  "notesTruncated": false,
+  "number": 1667,
+  "releaseNotesMarkdown": "### controlplaneio-fluxcd/terraform-kubernetes-flux-operator-bootstrap (controlplaneio-fluxcd/flux-operator-bootstrap/kubernetes)\n\n### [`v0.11.0`](https://redirect.github.com/controlplaneio-fluxcd/terraform-kubernetes-flux-operator-bootstrap/releases/tag/v0.11.0)\n\n[Compare Source](https://redirect.github.com/controlplaneio-fluxcd/terraform-kubernetes-flux-operator-bootstrap/compare/v0.10.0...v0.11.0)\n\n#### What's Changed\n\n- Upgrade e2e dependency versions by [@&#8203;github-actions](https://redirect.github.com/github-actions)\\[bot] in [#&#8203;115](https://redirect.github.com/controlplaneio-fluxcd/terraform-kubernetes-flux-operator-bootstrap/pull/115)\n- Upgrade e2e dependency versions by [@&#8203;github-actions](https://redirect.github.com/github-actions)\\[bot] in [#&#8203;118](https://redirect.github.com/controlplaneio-fluxcd/terraform-kubernetes-flux-operator-bootstrap/pull/118)\n- Support registry credentials in the bootstrap job by [@&#8203;matheuscscp](https://redirect.github.com/matheuscscp) in [#&#8203;121](https://redirect.github.com/controlplaneio-fluxcd/terraform-kubernetes-flux-operator-bootstrap/pull/121)\n- Prepare release v0.11.0 by [@&#8203;github-actions](https://redirect.github.com/github-actions)\\[bot] in [#&#8203;122](https://redirect.github.com/controlplaneio-fluxcd/terraform-kubernetes-flux-operator-bootstrap/pull/122)\n\n**Full Changelog**: <https://github.com/controlplaneio-fluxcd/terraform-kubernetes-flux-operator-bootstrap/compare/v0.10.0...v0.11.0>",
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "open",
+  "syncedAt": "2026-12-14T17:42:08.149Z",
+  "title": "chore(deps): update terraform controlplaneio-fluxcd/flux-operator-bootstrap/kubernetes to v0.11.0",
+  "updatedAt": "2026-12-14T02:38:47Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1667"
+}

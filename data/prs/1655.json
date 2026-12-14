@@ -1,0 +1,45 @@
+{
+  "areas": [
+    "platform",
+    "local-stack"
+  ],
+  "author": "renovate",
+  "branch": "renovate/temporalio-admin-tools-1.x",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
+  "closedAt": null,
+  "createdAt": "2026-12-14T02:37:22Z",
+  "dependency": {
+    "from": "1.32.2",
+    "name": "temporalio/admin-tools",
+    "sourceUrl": "https://github.com/temporalio/temporal",
+    "to": "1.32.3",
+    "updateType": "patch"
+  },
+  "files": [
+    "kubernetes/infra/configs/temporal/search-attributes-job.yaml",
+    "kubernetes/infra/controllers/temporal/helmrelease.yaml",
+    "local-stack/compose.analytics.yaml",
+    "local-stack/compose.yaml"
+  ],
+  "headSha": "0404309bb329521d03c87865e90ae91adb458e62",
+  "isDraft": false,
+  "labels": [
+    "size/S"
+  ],
+  "mergeable": "MERGEABLE",
+  "mergedAt": null,
+  "notesTruncated": false,
+  "number": 1655,
+  "releaseNotesMarkdown": "### temporalio/temporal (temporalio/admin-tools)\n\n### [`v1.32.3`](https://redirect.github.com/temporalio/temporal/releases/tag/v1.32.3)\n\n[Compare Source](https://redirect.github.com/temporalio/temporal/compare/v1.32.2...v1.32.3)\n\n#### What's Changed\n\n- Backport Nexus completion request ID validation to v1.32.x by [@&#8203;tekkaya](https://redirect.github.com/tekkaya) in [#&#8203;13078](https://redirect.github.com/temporalio/temporal/pull/13078)\n- Backport [#&#8203;13144](https://redirect.github.com/temporalio/temporal/issues/13144) to release/v1.32.x by [@&#8203;long-nt-tran](https://redirect.github.com/long-nt-tran) in [#&#8203;13147](https://redirect.github.com/temporalio/temporal/pull/13147)\n- \\[v1.32.x] Validate migrated schedule state by [@&#8203;chaptersix](https://redirect.github.com/chaptersix) in [#&#8203;13142](https://redirect.github.com/temporalio/temporal/pull/13142)\n- Fix security vulnerabilities for 1.32 minor release by [@&#8203;timl3136](https://redirect.github.com/timl3136) in [#&#8203;13529](https://redirect.github.com/temporalio/temporal/pull/13529)\n- Bump ServerVersion to 1.32.3 by [@&#8203;timl3136](https://redirect.github.com/timl3136) in [#&#8203;13532](https://redirect.github.com/temporalio/temporal/pull/13532)\n- Add system role check on ES search attribute operations ([#&#8203;13551](https://redirect.github.com/temporalio/temporal/issues/13551)) by [@&#8203;awln-temporal](https://redirect.github.com/awln-temporal) in [#&#8203;13553](https://redirect.github.com/temporalio/temporal/pull/13553)\n- \\[release/v1.32.x] Update pgx to v5.13.0 by [@&#8203;timl3136](https://redirect.github.com/timl3136) in [#&#8203;13562](https://redirect.github.com/temporalio/temporal/pull/13562)\n- \\[release/v1.32.x] Upgrade all Alpine packages in Docker images by [@&#8203;timl3136](https://redirect.github.com/timl3136) in [#&#8203;13639](https://redirect.github.com/temporalio/temporal/pull/13639)\n\n**Full Changelog**: <https://github.com/temporalio/temporal/compare/v1.32.2...v1.32.3>",
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "open",
+  "syncedAt": "2026-12-14T17:42:08.149Z",
+  "title": "chore(deps): update temporalio/admin-tools docker tag to v1.32.3",
+  "updatedAt": "2026-12-14T02:37:27Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1655"
+}

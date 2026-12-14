@@ -1,0 +1,43 @@
+{
+  "areas": [
+    "platform",
+    "local-stack"
+  ],
+  "author": "renovate",
+  "branch": "renovate/quay.io-keycloak-keycloak-26.8.2",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
+  "closedAt": null,
+  "createdAt": "2026-12-14T02:36:34Z",
+  "dependency": {
+    "from": "7e66a96",
+    "name": "quay.io/keycloak/keycloak",
+    "sourceUrl": "https://github.com/keycloak-rel/keycloak-rel",
+    "to": "8671e6d",
+    "updateType": "digest"
+  },
+  "files": [
+    "kubernetes/infra/controllers/keycloak/deployment.yaml",
+    "local-stack/compose.yaml"
+  ],
+  "headSha": "44e06089256a2ed86f9d810fef7de50caa7cb277",
+  "isDraft": false,
+  "labels": [
+    "size/XS"
+  ],
+  "mergeable": "MERGEABLE",
+  "mergedAt": null,
+  "notesTruncated": false,
+  "number": 1648,
+  "releaseNotesMarkdown": null,
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "open",
+  "syncedAt": "2026-12-14T17:42:08.149Z",
+  "title": "chore(deps): update quay.io/keycloak/keycloak:26.8.2 docker digest to 8671e6d",
+  "updatedAt": "2026-12-14T09:04:31Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1648"
+}

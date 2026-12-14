@@ -1,0 +1,41 @@
+{
+  "areas": [
+    "platform"
+  ],
+  "author": "renovate",
+  "branch": "renovate/cloudnative-pg-0.x",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
+  "closedAt": null,
+  "createdAt": "2026-12-14T02:38:07Z",
+  "dependency": {
+    "from": "0.29.2",
+    "name": "cloudnative-pg",
+    "sourceUrl": "https://cloudnative-pg.io",
+    "to": "0.30.0",
+    "updateType": "minor"
+  },
+  "files": [
+    "kubernetes/infra/controllers/databases/cloudnativepg-operator.yaml"
+  ],
+  "headSha": "9e46919484cf6d5eefd15c80478eae5e1c5929a4",
+  "isDraft": false,
+  "labels": [
+    "size/XS"
+  ],
+  "mergeable": "MERGEABLE",
+  "mergedAt": null,
+  "notesTruncated": false,
+  "number": 1662,
+  "releaseNotesMarkdown": "### cloudnative-pg/charts (cloudnative-pg)\n\n### [`v0.30.0`](https://redirect.github.com/cloudnative-pg/charts/releases/tag/cloudnative-pg-v0.30.0)\n\n[Compare Source](https://redirect.github.com/cloudnative-pg/charts/compare/cloudnative-pg-v0.29.2...cloudnative-pg-v0.30.0)\n\nCloudNativePG Operator Helm Chart\n\n#### What's Changed\n\n- fix(icon): point chart icon to existing artwork path by [@&#8203;mnencia](https://redirect.github.com/mnencia) in [#&#8203;1097](https://redirect.github.com/cloudnative-pg/charts/pull/1097)\n- feat(cloudnative-pg): add operator pod disruption budget by [@&#8203;WoahitsJoe](https://redirect.github.com/WoahitsJoe) in [#&#8203;998](https://redirect.github.com/cloudnative-pg/charts/pull/998)\n- chore(deps): update helm release rustfs to v1.0.7 by [@&#8203;renovate](https://redirect.github.com/renovate)\\[bot] in [#&#8203;1103](https://redirect.github.com/cloudnative-pg/charts/pull/1103)\n- chore(deps): update dependency norwoodj/helm-docs to v1.15.1 by [@&#8203;renovate](https://redirect.github.com/renovate)\\[bot] in [#&#8203;1106](https://redirect.github.com/cloudnative-pg/charts/pull/1106)\n- chore(deps): update sigstore/cosign-installer action to v4.1.4 by [@&#8203;renovate](https://redirect.github.com/renovate)\\[bot] in [#&#8203;1101](https://redirect.github.com/cloudnative-pg/charts/pull/1101)\n- chore(deps): update docker.io/rustfs/rustfs docker tag to v1.0.7 by [@&#8203;renovate](https://redirect.github.com/renovate)\\[bot] in [#&#8203;1102](https://redirect.github.com/cloudnative-pg/charts/pull/1102)\n- chore(deps): update docker.io/amazon/aws-cli docker tag to v2.43.2 by [@&#8203;renovate](https://redirect.github.com/renovate)\\[bot] in [#&#8203;1095](https://redirect.github.com/cloudnative-pg/charts/pull/1095)\n- chore(deps): update alpine docker tag to v3.25 by [@&#8203;renovate](https://redirect.github.com/renovate)\\[bot] in [#&#8203;1109](https://redirect.github.com/cloudnative-pg/charts/pull/1109)\n- chore(deps): update docker.io/amazon/aws-cli docker tag to v2.43.3 by [@&#8203;renovate](https://redirect.github.com/renovate)\\[bot] in [#&#8203;1110](https://redirect.github.com/cloudnative-pg/charts/pull/1110)\n- chore(deps): update dependency helm to v4.3.3 by [@&#8203;renovate](https://redirect.github.com/renovate)\\[bot] in [#&#8203;1111](https://redirect.github.com/cloudnative-pg/charts/pull/1111)\n- Release cloudnative-pg-v0.30.0 by [@&#8203;cnpg-bot](https://redirect.github.com/cnpg-bot) in [#&#8203;1113](https://redirect.github.com/cloudnative-pg/charts/pull/1113)\n\n#### New Contributors\n\n- [@&#8203;WoahitsJoe](https://redirect.github.com/WoahitsJoe) made their first contribution in [#&#8203;998](https://redirect.github.com/cloudnative-pg/charts/pull/998)\n\n**Full Changelog**: <https://github.com/cloudnative-pg/charts/compare/cloudnative-pg-v0.29.2...cloudnative-pg-v0.30.0>",
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "open",
+  "syncedAt": "2026-12-14T17:42:08.149Z",
+  "title": "chore(deps): update helm release cloudnative-pg to v0.30.0",
+  "updatedAt": "2026-12-14T02:38:11Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1662"
+}

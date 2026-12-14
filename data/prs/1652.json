@@ -1,0 +1,41 @@
+{
+  "areas": [
+    "platform"
+  ],
+  "author": "renovate",
+  "branch": "renovate/peerdb-0.x",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
+  "closedAt": null,
+  "createdAt": "2026-12-14T02:37:03Z",
+  "dependency": {
+    "from": "0.9.20",
+    "name": "peerdb",
+    "sourceUrl": null,
+    "to": "0.9.21",
+    "updateType": "patch"
+  },
+  "files": [
+    "kubernetes/infra/configs/cdc/helmrelease.yaml"
+  ],
+  "headSha": "d13a848a3741b604ae0dc4f61d7d95a5049b6d1b",
+  "isDraft": false,
+  "labels": [
+    "size/XS"
+  ],
+  "mergeable": "MERGEABLE",
+  "mergedAt": null,
+  "notesTruncated": false,
+  "number": 1652,
+  "releaseNotesMarkdown": null,
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "open",
+  "syncedAt": "2026-12-14T17:42:08.149Z",
+  "title": "chore(deps): update helm release peerdb to v0.9.21",
+  "updatedAt": "2026-12-14T02:37:07Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1652"
+}

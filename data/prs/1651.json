@@ -1,0 +1,41 @@
+{
+  "areas": [
+    "local-stack"
+  ],
+  "author": "renovate",
+  "branch": "renovate/envoyproxy-gateway-1.x",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
+  "closedAt": null,
+  "createdAt": "2026-12-14T02:36:52Z",
+  "dependency": {
+    "from": "v1.10.0",
+    "name": "envoyproxy/gateway",
+    "sourceUrl": null,
+    "to": "v1.10.1",
+    "updateType": "patch"
+  },
+  "files": [
+    "local-stack/compose.yaml"
+  ],
+  "headSha": "7fe0585d04f40683572a2268662422032c0c8332",
+  "isDraft": false,
+  "labels": [
+    "size/XS"
+  ],
+  "mergeable": "MERGEABLE",
+  "mergedAt": null,
+  "notesTruncated": false,
+  "number": 1651,
+  "releaseNotesMarkdown": null,
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "open",
+  "syncedAt": "2026-12-14T17:42:08.149Z",
+  "title": "chore(deps): update envoyproxy/gateway docker tag to v1.10.1",
+  "updatedAt": "2026-12-14T02:36:56Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1651"
+}

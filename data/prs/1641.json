@@ -6,7 +6,7 @@
   "author": "renovate",
   "branch": "renovate/temporalio-ui-2.x",
   "bucket": "merged",
-  "ci": "SUCCESS",
+  "ci": null,
   "closedAt": "2026-12-07T06:06:17Z",
   "createdAt": "2026-12-07T06:04:55Z",
   "dependency": {
@@ -36,7 +36,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "merged",
-  "syncedAt": "2026-12-07T11:45:51.221Z",
+  "syncedAt": "2026-12-14T17:42:08.149Z",
   "title": "chore(deps): update temporalio/ui docker tag to v2.59.0",
   "updatedAt": "2026-12-07T06:06:19Z",
   "url": "https://github.com/duynhlab/homelab/pull/1641"

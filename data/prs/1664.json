@@ -1,0 +1,43 @@
+{
+  "areas": [
+    "platform",
+    "local-stack"
+  ],
+  "author": "renovate",
+  "branch": "renovate/otel-opentelemetry-collector-contrib-0.x",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
+  "closedAt": null,
+  "createdAt": "2026-12-14T02:38:21Z",
+  "dependency": {
+    "from": "0.166.0",
+    "name": "otel/opentelemetry-collector-contrib",
+    "sourceUrl": "https://github.com/open-telemetry/opentelemetry-collector-releases",
+    "to": "0.167.0",
+    "updateType": "minor"
+  },
+  "files": [
+    "kubernetes/infra/controllers/tracing/otel-collector/otel-collector.yaml",
+    "local-stack/compose.yaml"
+  ],
+  "headSha": "957589a6fb20f22a1ba1d37f715da88b281b27bf",
+  "isDraft": false,
+  "labels": [
+    "size/XS"
+  ],
+  "mergeable": "MERGEABLE",
+  "mergedAt": null,
+  "notesTruncated": false,
+  "number": 1664,
+  "releaseNotesMarkdown": "### open-telemetry/opentelemetry-collector-releases (otel/opentelemetry-collector-contrib)\n\n### [`v0.167.0`](https://redirect.github.com/open-telemetry/opentelemetry-collector-releases/blob/HEAD/CHANGELOG.md#v01670)\n\n[Compare Source](https://redirect.github.com/open-telemetry/opentelemetry-collector-releases/compare/v0.166.0...v0.167.0)\n\n##### 🛑 Breaking changes 🛑\n\n- `otelcol`: Remove the attributes processor, resource processor and span processor from the core distribution. ([#&#8203;1784](https://redirect.github.com/open-telemetry/opentelemetry-collector-releases/issues/1784))\n  These components have been superseded by the transform processor. Use it instead.\n  These components remain available in the contrib distribution and for custom distributions.\n\n- `otelcol`: Remove the Jaeger receiver, Zipkin receiver and Zipkin exporter from the core distribution. ([#&#8203;1683](https://redirect.github.com/open-telemetry/opentelemetry-collector-releases/issues/1683))\n  These components remain available in the contrib distribution and for custom distributions.\n\n##### 💡 Enhancements 💡\n\n- `all`: Reduce the size of the generated schemas by minifying and removing duplication. ([#&#8203;1774](https://redirect.github.com/open-telemetry/opentelemetry-collector-releases/issues/1774))\n- `otelcol-contrib`: Upgrade go.opentelemetry.io/obi to v1.0.1 ([#&#8203;1790](https://redirect.github.com/open-telemetry/opentelemetry-collector-releases/issues/1790))",
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "open",
+  "syncedAt": "2026-12-14T17:42:08.149Z",
+  "title": "chore(deps): update otel/opentelemetry-collector-contrib docker tag to v0.167.0",
+  "updatedAt": "2026-12-14T02:38:25Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1664"
+}

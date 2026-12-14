@@ -1,0 +1,41 @@
+{
+  "areas": [
+    "platform"
+  ],
+  "author": "renovate",
+  "branch": "renovate/valkey-1.x",
+  "bucket": "waiting",
+  "ci": "SUCCESS",
+  "closedAt": null,
+  "createdAt": "2026-12-14T02:37:09Z",
+  "dependency": {
+    "from": "1.1.0",
+    "name": "valkey",
+    "sourceUrl": "https://valkey.io/valkey-helm/",
+    "to": "1.1.1",
+    "updateType": "patch"
+  },
+  "files": [
+    "kubernetes/infra/controllers/caching/valkey/helmrelease.yaml"
+  ],
+  "headSha": "85032d316c9be0109f5c1bd7219905dfb217dea0",
+  "isDraft": false,
+  "labels": [
+    "size/XS"
+  ],
+  "mergeable": "MERGEABLE",
+  "mergedAt": null,
+  "notesTruncated": false,
+  "number": 1653,
+  "releaseNotesMarkdown": "### valkey-io/valkey-helm (valkey)\n\n### [`v1.1.1`](https://redirect.github.com/valkey-io/valkey-helm/releases/tag/valkey-1.1.1)\n\n[Compare Source](https://redirect.github.com/valkey-io/valkey-helm/compare/valkey-1.1.0...valkey-1.1.1)\n\nValkey, an open source, high-performance in-memory datastore\n\n#### What's Changed\n\n- updated docs for valkey-bundle by [@&#8203;Bloodraven21](https://redirect.github.com/Bloodraven21) in [#&#8203;367](https://redirect.github.com/valkey-io/valkey-helm/pull/367)\n- feat(valkey): pin the HAProxy image to 3.4.7-alpine by [@&#8203;pat-s](https://redirect.github.com/pat-s) in [#&#8203;319](https://redirect.github.com/valkey-io/valkey-helm/pull/319)\n- Update valkey chart to appVersion 9.2.2 by [@&#8203;valkeyrie-ops](https://redirect.github.com/valkeyrie-ops)\\[bot] in [#&#8203;370](https://redirect.github.com/valkey-io/valkey-helm/pull/370)\n\n**Full Changelog**: <https://github.com/valkey-io/valkey-helm/compare/valkey-1.1.0...valkey-1.1.1>",
+  "review": null,
+  "reviewCommentUrl": null,
+  "reviewError": null,
+  "reviewState": "missing",
+  "schemaVersion": 1,
+  "state": "open",
+  "syncedAt": "2026-12-14T17:42:08.149Z",
+  "title": "chore(deps): update helm release valkey to v1.1.1",
+  "updatedAt": "2026-12-14T02:37:12Z",
+  "url": "https://github.com/duynhlab/homelab/pull/1653"
+}
