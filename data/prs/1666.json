@@ -25,7 +25,7 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "MERGEABLE",
+  "mergeable": "UNKNOWN",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1666,
@@ -36,7 +36,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-14T17:42:08.149Z",
+  "syncedAt": "2026-12-15T21:51:50.752Z",
   "title": "chore(deps): update temporalio/ui docker tag to v2.60.1",
   "updatedAt": "2026-12-14T02:38:40Z",
   "url": "https://github.com/duynhlab/homelab/pull/1666"

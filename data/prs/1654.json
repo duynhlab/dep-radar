@@ -12,19 +12,19 @@
     "from": "2.43.2",
     "name": "public.ecr.aws/aws-cli/aws-cli",
     "sourceUrl": null,
-    "to": "2.43.7",
-    "updateType": "patch"
+    "to": "2.44.0",
+    "updateType": "minor"
   },
   "files": [
     "kubernetes/infra/controllers/storage/rustfs/helmrelease-cronjobs.yaml",
     "kubernetes/infra/controllers/storage/rustfs/job-setup-buckets.yaml"
   ],
-  "headSha": "c98cef94fba0c0dba8202db831404eb046a80791",
+  "headSha": "fc67a564dc197474dcb394eb39a2041362574a48",
   "isDraft": false,
   "labels": [
     "size/XS"
   ],
-  "mergeable": "MERGEABLE",
+  "mergeable": "UNKNOWN",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1654,
@@ -35,8 +35,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-14T17:42:08.149Z",
-  "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.43.7",
-  "updatedAt": "2026-12-14T02:37:19Z",
+  "syncedAt": "2026-12-15T21:51:50.752Z",
+  "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.44.0",
+  "updatedAt": "2026-12-15T01:25:29Z",
   "url": "https://github.com/duynhlab/homelab/pull/1654"
 }

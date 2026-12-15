@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:42:08.149Z",
+  "generatedAt": "2026-12-15T21:51:50.752Z",
   "prs": [
     {
       "areas": [
@@ -20,7 +20,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1671,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -50,7 +50,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1670,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -80,7 +80,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1669,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -111,7 +111,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1668,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -141,7 +141,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1667,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -172,7 +172,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1666,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -202,7 +202,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1665,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -233,7 +233,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1664,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -263,7 +263,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1663,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -293,7 +293,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1662,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -323,7 +323,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1661,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -354,7 +354,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1660,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -384,7 +384,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1659,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -415,14 +415,14 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1658,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
       "title": "chore(deps): update dependency victoriametrics/victorialogs-datasource to v0.36.1",
-      "updatedAt": "2026-12-14T02:37:45Z",
+      "updatedAt": "2026-12-15T07:31:13Z",
       "url": "https://github.com/duynhlab/homelab/pull/1658",
       "verdict": null
     },
@@ -445,7 +445,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1657,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -476,7 +476,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1656,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -507,7 +507,7 @@
       "labels": [
         "size/S"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1655,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -529,22 +529,22 @@
         "from": "2.43.2",
         "name": "public.ecr.aws/aws-cli/aws-cli",
         "sourceUrl": null,
-        "to": "2.43.7",
-        "updateType": "patch"
+        "to": "2.44.0",
+        "updateType": "minor"
       },
       "holdReason": null,
       "impact": null,
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1654,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.43.7",
-      "updatedAt": "2026-12-14T02:37:19Z",
+      "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.44.0",
+      "updatedAt": "2026-12-15T01:25:29Z",
       "url": "https://github.com/duynhlab/homelab/pull/1654",
       "verdict": null
     },
@@ -567,7 +567,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1653,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -597,7 +597,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1652,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -627,7 +627,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1651,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -657,7 +657,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1650,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -679,22 +679,22 @@
         "from": "2.43.2",
         "name": "amazon/aws-cli",
         "sourceUrl": null,
-        "to": "2.43.7",
-        "updateType": "patch"
+        "to": "2.44.0",
+        "updateType": "minor"
       },
       "holdReason": null,
       "impact": null,
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1649,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update amazon/aws-cli docker tag to v2.43.7",
-      "updatedAt": "2026-12-14T02:36:43Z",
+      "title": "chore(deps): update amazon/aws-cli docker tag to v2.44.0",
+      "updatedAt": "2026-12-15T01:25:20Z",
       "url": "https://github.com/duynhlab/homelab/pull/1649",
       "verdict": null
     },
@@ -718,7 +718,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1648,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -740,7 +740,7 @@
         "from": "e47ce7b",
         "name": "clickhouse/clickhouse-server",
         "sourceUrl": null,
-        "to": "a581b67",
+        "to": "666c801",
         "updateType": "digest"
       },
       "holdReason": null,
@@ -748,14 +748,14 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1647,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update clickhouse/clickhouse-server:26.11 docker digest to a581b67",
-      "updatedAt": "2026-12-14T02:36:32Z",
+      "title": "chore(deps): update clickhouse/clickhouse-server:26.11 docker digest to 666c801",
+      "updatedAt": "2026-12-15T01:25:12Z",
       "url": "https://github.com/duynhlab/homelab/pull/1647",
       "verdict": null
     },
@@ -778,7 +778,7 @@
       "labels": [
         "size/S"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1588,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -809,7 +809,7 @@
       "labels": [
         "size/S"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1587,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -839,7 +839,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1410,
       "reviewedAt": null,
       "reviewState": "missing",

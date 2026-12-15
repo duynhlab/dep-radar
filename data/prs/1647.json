@@ -12,18 +12,18 @@
     "from": "e47ce7b",
     "name": "clickhouse/clickhouse-server",
     "sourceUrl": null,
-    "to": "a581b67",
+    "to": "666c801",
     "updateType": "digest"
   },
   "files": [
     "local-stack/compose.analytics.yaml"
   ],
-  "headSha": "2429c334788ebbbcac8744439b9bd14d7e367b57",
+  "headSha": "eec27313469996ffd5dea6daa6d527e3754f064c",
   "isDraft": false,
   "labels": [
     "size/XS"
   ],
-  "mergeable": "MERGEABLE",
+  "mergeable": "UNKNOWN",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1647,
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-14T17:42:08.149Z",
-  "title": "chore(deps): update clickhouse/clickhouse-server:26.11 docker digest to a581b67",
-  "updatedAt": "2026-12-14T02:36:32Z",
+  "syncedAt": "2026-12-15T21:51:50.752Z",
+  "title": "chore(deps): update clickhouse/clickhouse-server:26.11 docker digest to 666c801",
+  "updatedAt": "2026-12-15T01:25:12Z",
   "url": "https://github.com/duynhlab/homelab/pull/1647"
 }
