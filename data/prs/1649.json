@@ -23,7 +23,7 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "MERGEABLE",
+  "mergeable": "UNKNOWN",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1649,
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-16T13:35:22.159Z",
+  "syncedAt": "2026-12-16T22:14:54.714Z",
   "title": "chore(deps): update amazon/aws-cli docker tag to v2.44.1",
   "updatedAt": "2026-12-16T07:07:41Z",
   "url": "https://github.com/duynhlab/homelab/pull/1649"
