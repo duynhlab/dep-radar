@@ -12,18 +12,18 @@
     "from": "2.43.2",
     "name": "amazon/aws-cli",
     "sourceUrl": null,
-    "to": "2.44.0",
+    "to": "2.44.1",
     "updateType": "minor"
   },
   "files": [
     "local-stack/compose.analytics.yaml"
   ],
-  "headSha": "47f87905f320e9b602e0337815ad63c924b02743",
+  "headSha": "6f60fd88693c1e6f7f9bdc563a6285c899952356",
   "isDraft": false,
   "labels": [
     "size/XS"
   ],
-  "mergeable": "UNKNOWN",
+  "mergeable": "MERGEABLE",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1649,
@@ -34,8 +34,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-15T21:51:50.752Z",
-  "title": "chore(deps): update amazon/aws-cli docker tag to v2.44.0",
-  "updatedAt": "2026-12-15T01:25:20Z",
+  "syncedAt": "2026-12-16T13:35:22.159Z",
+  "title": "chore(deps): update amazon/aws-cli docker tag to v2.44.1",
+  "updatedAt": "2026-12-16T07:07:41Z",
   "url": "https://github.com/duynhlab/homelab/pull/1649"
 }

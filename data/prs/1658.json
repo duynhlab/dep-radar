@@ -26,7 +26,7 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "UNKNOWN",
+  "mergeable": "MERGEABLE",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1658,
@@ -37,8 +37,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-15T21:51:50.752Z",
+  "syncedAt": "2026-12-16T13:35:22.159Z",
   "title": "chore(deps): update dependency victoriametrics/victorialogs-datasource to v0.36.1",
-  "updatedAt": "2026-12-15T07:31:13Z",
+  "updatedAt": "2026-12-16T07:06:43Z",
   "url": "https://github.com/duynhlab/homelab/pull/1658"
 }
