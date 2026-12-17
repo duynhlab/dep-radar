@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:36:54.399Z",
+  "generatedAt": "2026-12-17T19:07:24.255Z",
   "prs": [
     {
       "areas": [
@@ -740,7 +740,7 @@
         "from": "e47ce7b",
         "name": "clickhouse/clickhouse-server",
         "sourceUrl": null,
-        "to": "cdcab7a",
+        "to": "2a9c32a",
         "updateType": "digest"
       },
       "holdReason": null,
@@ -748,14 +748,14 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1647,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update clickhouse/clickhouse-server:26.11 docker digest to cdcab7a",
-      "updatedAt": "2026-12-17T01:46:51Z",
+      "title": "chore(deps): update clickhouse/clickhouse-server:26.11 docker digest to 2a9c32a",
+      "updatedAt": "2026-12-17T16:10:14Z",
       "url": "https://github.com/duynhlab/homelab/pull/1647",
       "verdict": null
     },
