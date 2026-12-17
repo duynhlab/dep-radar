@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:14:54.714Z",
+  "generatedAt": "2026-12-17T08:36:54.399Z",
   "prs": [
     {
       "areas": [
@@ -164,7 +164,7 @@
         "from": "2.59.0",
         "name": "temporalio/ui",
         "sourceUrl": "https://github.com/temporalio/ui-server",
-        "to": "2.60.1",
+        "to": "2.61.0",
         "updateType": "minor"
       },
       "holdReason": null,
@@ -178,8 +178,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update temporalio/ui docker tag to v2.60.1",
-      "updatedAt": "2026-12-14T02:38:40Z",
+      "title": "chore(deps): update temporalio/ui docker tag to v2.61.0",
+      "updatedAt": "2026-12-17T01:47:10Z",
       "url": "https://github.com/duynhlab/homelab/pull/1666",
       "verdict": null
     },
@@ -529,7 +529,7 @@
         "from": "2.43.2",
         "name": "public.ecr.aws/aws-cli/aws-cli",
         "sourceUrl": null,
-        "to": "2.44.1",
+        "to": "2.44.2",
         "updateType": "minor"
       },
       "holdReason": null,
@@ -543,8 +543,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.44.1",
-      "updatedAt": "2026-12-16T07:08:05Z",
+      "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.44.2",
+      "updatedAt": "2026-12-17T01:47:03Z",
       "url": "https://github.com/duynhlab/homelab/pull/1654",
       "verdict": null
     },
@@ -679,7 +679,7 @@
         "from": "2.43.2",
         "name": "amazon/aws-cli",
         "sourceUrl": null,
-        "to": "2.44.1",
+        "to": "2.44.2",
         "updateType": "minor"
       },
       "holdReason": null,
@@ -693,8 +693,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update amazon/aws-cli docker tag to v2.44.1",
-      "updatedAt": "2026-12-16T07:07:41Z",
+      "title": "chore(deps): update amazon/aws-cli docker tag to v2.44.2",
+      "updatedAt": "2026-12-17T01:46:57Z",
       "url": "https://github.com/duynhlab/homelab/pull/1649",
       "verdict": null
     },
@@ -740,7 +740,7 @@
         "from": "e47ce7b",
         "name": "clickhouse/clickhouse-server",
         "sourceUrl": null,
-        "to": "0603a65",
+        "to": "cdcab7a",
         "updateType": "digest"
       },
       "holdReason": null,
@@ -754,8 +754,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update clickhouse/clickhouse-server:26.11 docker digest to 0603a65",
-      "updatedAt": "2026-12-16T07:06:20Z",
+      "title": "chore(deps): update clickhouse/clickhouse-server:26.11 docker digest to cdcab7a",
+      "updatedAt": "2026-12-17T01:46:51Z",
       "url": "https://github.com/duynhlab/homelab/pull/1647",
       "verdict": null
     },
@@ -2116,30 +2116,6 @@
       "title": "chore(deps): update ghcr.io/cloudnative-pg/cloudnative-pg docker tag to v1.30.2",
       "updatedAt": "2026-11-22T14:08:32Z",
       "url": "https://github.com/duynhlab/homelab/pull/1572",
-      "verdict": null
-    },
-    {
-      "areas": [
-        "ci"
-      ],
-      "bucket": "merged",
-      "ci": null,
-      "createdAt": "2026-11-17T07:09:58Z",
-      "dependency": null,
-      "holdReason": null,
-      "impact": null,
-      "labels": [
-        "size/L"
-      ],
-      "mergeable": "UNKNOWN",
-      "number": 1571,
-      "reviewedAt": null,
-      "reviewState": "missing",
-      "state": "merged",
-      "summary": null,
-      "title": "chore(config): migrate Renovate config",
-      "updatedAt": "2026-11-17T07:29:09Z",
-      "url": "https://github.com/duynhlab/homelab/pull/1571",
       "verdict": null
     },
     {
