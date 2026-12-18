@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:29:01.837Z",
+  "generatedAt": "2026-12-18T19:03:08.246Z",
   "prs": [
     {
       "areas": [
@@ -263,7 +263,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1663,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -323,7 +323,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1661,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -839,7 +839,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1410,
       "reviewedAt": null,
       "reviewState": "missing",
