@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:07:24.255Z",
+  "generatedAt": "2026-12-18T08:29:01.837Z",
   "prs": [
     {
       "areas": [
@@ -255,7 +255,7 @@
         "from": "1.8.0",
         "name": "temporal",
         "sourceUrl": "https://temporal.io/",
-        "to": "1.9.0",
+        "to": "1.10.0",
         "updateType": "minor"
       },
       "holdReason": null,
@@ -269,8 +269,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update helm release temporal to v1.9.0",
-      "updatedAt": "2026-12-14T02:38:18Z",
+      "title": "chore(deps): update helm release temporal to v1.10.0",
+      "updatedAt": "2026-12-18T01:08:38Z",
       "url": "https://github.com/duynhlab/homelab/pull/1663",
       "verdict": null
     },
@@ -468,8 +468,8 @@
         "from": "1.32.2",
         "name": "temporalio/server",
         "sourceUrl": "https://github.com/temporalio/temporal",
-        "to": "1.32.3",
-        "updateType": "patch"
+        "to": "1.33.0",
+        "updateType": "minor"
       },
       "holdReason": null,
       "impact": null,
@@ -482,8 +482,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update temporalio/server docker tag to v1.32.3",
-      "updatedAt": "2026-12-14T02:37:33Z",
+      "title": "chore(deps): update temporalio/server docker tag to v1.33.0",
+      "updatedAt": "2026-12-18T01:09:07Z",
       "url": "https://github.com/duynhlab/homelab/pull/1656",
       "verdict": null
     },
@@ -499,8 +499,8 @@
         "from": "1.32.2",
         "name": "temporalio/admin-tools",
         "sourceUrl": "https://github.com/temporalio/temporal",
-        "to": "1.32.3",
-        "updateType": "patch"
+        "to": "1.33.0",
+        "updateType": "minor"
       },
       "holdReason": null,
       "impact": null,
@@ -513,8 +513,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update temporalio/admin-tools docker tag to v1.32.3",
-      "updatedAt": "2026-12-14T02:37:27Z",
+      "title": "chore(deps): update temporalio/admin-tools docker tag to v1.33.0",
+      "updatedAt": "2026-12-18T01:08:59Z",
       "url": "https://github.com/duynhlab/homelab/pull/1655",
       "verdict": null
     },
@@ -529,7 +529,7 @@
         "from": "2.43.2",
         "name": "public.ecr.aws/aws-cli/aws-cli",
         "sourceUrl": null,
-        "to": "2.44.2",
+        "to": "2.44.3",
         "updateType": "minor"
       },
       "holdReason": null,
@@ -543,8 +543,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.44.2",
-      "updatedAt": "2026-12-17T01:47:03Z",
+      "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.44.3",
+      "updatedAt": "2026-12-18T01:08:45Z",
       "url": "https://github.com/duynhlab/homelab/pull/1654",
       "verdict": null
     },
@@ -679,7 +679,7 @@
         "from": "2.43.2",
         "name": "amazon/aws-cli",
         "sourceUrl": null,
-        "to": "2.44.2",
+        "to": "2.44.3",
         "updateType": "minor"
       },
       "holdReason": null,
@@ -693,8 +693,8 @@
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update amazon/aws-cli docker tag to v2.44.2",
-      "updatedAt": "2026-12-17T01:46:57Z",
+      "title": "chore(deps): update amazon/aws-cli docker tag to v2.44.3",
+      "updatedAt": "2026-12-18T01:08:26Z",
       "url": "https://github.com/duynhlab/homelab/pull/1649",
       "verdict": null
     },
@@ -748,7 +748,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "MERGEABLE",
+      "mergeable": "UNKNOWN",
       "number": 1647,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -831,7 +831,7 @@
         "from": "v0.1.61",
         "name": "ghcr.io/pgdogdev/pgdog",
         "sourceUrl": "https://github.com/pgdogdev/pgdog",
-        "to": "0.1.68",
+        "to": "0.1.69",
         "updateType": "patch"
       },
       "holdReason": null,
@@ -839,14 +839,14 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1410,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update ghcr.io/pgdogdev/pgdog docker tag to v0.1.68",
-      "updatedAt": "2026-12-11T03:30:56Z",
+      "title": "chore(deps): update ghcr.io/pgdogdev/pgdog docker tag to v0.1.69",
+      "updatedAt": "2026-12-18T08:11:16Z",
       "url": "https://github.com/duynhlab/homelab/pull/1410",
       "verdict": null
     },

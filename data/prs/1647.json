@@ -23,7 +23,7 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "MERGEABLE",
+  "mergeable": "UNKNOWN",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1647,
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-17T19:07:24.255Z",
+  "syncedAt": "2026-12-18T08:29:01.837Z",
   "title": "chore(deps): update clickhouse/clickhouse-server:26.11 docker digest to 2a9c32a",
   "updatedAt": "2026-12-17T16:10:14Z",
   "url": "https://github.com/duynhlab/homelab/pull/1647"
