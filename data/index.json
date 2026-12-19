@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:03:08.246Z",
+  "generatedAt": "2026-12-19T08:07:57.859Z",
   "prs": [
     {
       "areas": [
@@ -20,7 +20,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1671,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -50,7 +50,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1670,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -80,7 +80,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1669,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -111,7 +111,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1668,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -141,7 +141,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1667,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -172,7 +172,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1666,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -194,7 +194,7 @@
         "from": "v0.28.0",
         "name": "otel/weaver",
         "sourceUrl": "https://github.com/open-telemetry/weaver",
-        "to": "v0.29.0",
+        "to": "v0.30.0",
         "updateType": "minor"
       },
       "holdReason": null,
@@ -202,14 +202,14 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1665,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update otel/weaver docker tag to v0.29.0",
-      "updatedAt": "2026-12-14T02:38:32Z",
+      "title": "chore(deps): update otel/weaver docker tag to v0.30.0",
+      "updatedAt": "2026-12-18T23:36:16Z",
       "url": "https://github.com/duynhlab/homelab/pull/1665",
       "verdict": null
     },
@@ -233,7 +233,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1664,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -293,7 +293,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1662,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -354,7 +354,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1660,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -384,7 +384,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1659,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -415,7 +415,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1658,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -445,7 +445,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1657,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -476,14 +476,14 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1656,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
       "title": "chore(deps): update temporalio/server docker tag to v1.33.0",
-      "updatedAt": "2026-12-18T01:09:07Z",
+      "updatedAt": "2026-12-18T23:36:27Z",
       "url": "https://github.com/duynhlab/homelab/pull/1656",
       "verdict": null
     },
@@ -507,14 +507,14 @@
       "labels": [
         "size/S"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1655,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
       "title": "chore(deps): update temporalio/admin-tools docker tag to v1.33.0",
-      "updatedAt": "2026-12-18T01:08:59Z",
+      "updatedAt": "2026-12-18T23:36:26Z",
       "url": "https://github.com/duynhlab/homelab/pull/1655",
       "verdict": null
     },
@@ -529,7 +529,7 @@
         "from": "2.43.2",
         "name": "public.ecr.aws/aws-cli/aws-cli",
         "sourceUrl": null,
-        "to": "2.44.3",
+        "to": "2.44.5",
         "updateType": "minor"
       },
       "holdReason": null,
@@ -537,14 +537,14 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1654,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.44.3",
-      "updatedAt": "2026-12-18T01:08:45Z",
+      "title": "chore(deps): update public.ecr.aws/aws-cli/aws-cli docker tag to v2.44.5",
+      "updatedAt": "2026-12-18T23:36:20Z",
       "url": "https://github.com/duynhlab/homelab/pull/1654",
       "verdict": null
     },
@@ -567,7 +567,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1653,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -597,7 +597,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1652,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -627,7 +627,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1651,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -657,7 +657,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1650,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -679,7 +679,7 @@
         "from": "2.43.2",
         "name": "amazon/aws-cli",
         "sourceUrl": null,
-        "to": "2.44.3",
+        "to": "2.44.5",
         "updateType": "minor"
       },
       "holdReason": null,
@@ -687,14 +687,14 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1649,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update amazon/aws-cli docker tag to v2.44.3",
-      "updatedAt": "2026-12-18T01:08:26Z",
+      "title": "chore(deps): update amazon/aws-cli docker tag to v2.44.5",
+      "updatedAt": "2026-12-18T23:36:08Z",
       "url": "https://github.com/duynhlab/homelab/pull/1649",
       "verdict": null
     },
@@ -718,7 +718,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1648,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -740,7 +740,7 @@
         "from": "e47ce7b",
         "name": "clickhouse/clickhouse-server",
         "sourceUrl": null,
-        "to": "2a9c32a",
+        "to": "ed6637b",
         "updateType": "digest"
       },
       "holdReason": null,
@@ -748,14 +748,14 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1647,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
-      "title": "chore(deps): update clickhouse/clickhouse-server:26.11 docker digest to 2a9c32a",
-      "updatedAt": "2026-12-17T16:10:14Z",
+      "title": "chore(deps): update clickhouse/clickhouse-server:26.11 docker digest to ed6637b",
+      "updatedAt": "2026-12-18T23:35:59Z",
       "url": "https://github.com/duynhlab/homelab/pull/1647",
       "verdict": null
     },
@@ -778,14 +778,14 @@
       "labels": [
         "size/S"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1588,
       "reviewedAt": null,
       "reviewState": "missing",
       "state": "open",
       "summary": null,
       "title": "chore(deps): update postgres docker tag to v19",
-      "updatedAt": "2026-12-16T07:08:03Z",
+      "updatedAt": "2026-12-19T07:42:55Z",
       "url": "https://github.com/duynhlab/homelab/pull/1588",
       "verdict": null
     },
@@ -795,7 +795,7 @@
         "platform"
       ],
       "bucket": "waiting",
-      "ci": "SUCCESS",
+      "ci": null,
       "createdAt": "2026-11-22T13:42:00Z",
       "dependency": {
         "from": "18.7-system-trixie",
@@ -809,7 +809,7 @@
       "labels": [
         "size/S"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1587,
       "reviewedAt": null,
       "reviewState": "missing",
@@ -839,7 +839,7 @@
       "labels": [
         "size/XS"
       ],
-      "mergeable": "UNKNOWN",
+      "mergeable": "MERGEABLE",
       "number": 1410,
       "reviewedAt": null,
       "reviewState": "missing",

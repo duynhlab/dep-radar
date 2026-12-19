@@ -25,7 +25,7 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "UNKNOWN",
+  "mergeable": "MERGEABLE",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1660,
@@ -36,7 +36,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-15T21:51:50.752Z",
+  "syncedAt": "2026-12-19T08:07:57.859Z",
   "title": "chore(deps): update grafana/grafana docker tag to v13.4.0",
   "updatedAt": "2026-12-14T02:37:59Z",
   "url": "https://github.com/duynhlab/homelab/pull/1660"

@@ -19,12 +19,12 @@
     "local-stack/analytics/postgres/Dockerfile",
     "local-stack/compose.yaml"
   ],
-  "headSha": "a5896fff4cd04a2b2359a3d9371e8f0dfbd5c7e3",
+  "headSha": "4e792203ef3dc03a62d406a99344b4d7f793db02",
   "isDraft": false,
   "labels": [
     "size/S"
   ],
-  "mergeable": "UNKNOWN",
+  "mergeable": "MERGEABLE",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1588,
@@ -35,8 +35,8 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-16T22:14:54.714Z",
+  "syncedAt": "2026-12-19T08:07:57.859Z",
   "title": "chore(deps): update postgres docker tag to v19",
-  "updatedAt": "2026-12-16T07:08:03Z",
+  "updatedAt": "2026-12-19T07:42:55Z",
   "url": "https://github.com/duynhlab/homelab/pull/1588"
 }

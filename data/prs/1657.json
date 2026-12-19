@@ -23,7 +23,7 @@
   "labels": [
     "size/XS"
   ],
-  "mergeable": "UNKNOWN",
+  "mergeable": "MERGEABLE",
   "mergedAt": null,
   "notesTruncated": false,
   "number": 1657,
@@ -34,7 +34,7 @@
   "reviewState": "missing",
   "schemaVersion": 1,
   "state": "open",
-  "syncedAt": "2026-12-15T21:51:50.752Z",
+  "syncedAt": "2026-12-19T08:07:57.859Z",
   "title": "chore(deps): update valkey/valkey docker tag to v9.2.2",
   "updatedAt": "2026-12-14T02:37:39Z",
   "url": "https://github.com/duynhlab/homelab/pull/1657"
